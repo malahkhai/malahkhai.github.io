@@ -14,7 +14,6 @@
     <!-- Tailwind CSS CDN -->
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-    <script src="analytics.js" defer></script>
 
 
     <style>
@@ -145,30 +144,6 @@
             .skills-workflow .skills-card p { grid-column: 1; }
             .skills-workflow .skills-tags { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
         }
-
-        .analytics-panel {
-            position: fixed;
-            z-index: 60;
-            inset: auto 1rem 1rem auto;
-            width: min(27rem, calc(100% - 2rem));
-            padding: 1.25rem;
-            border: 1px solid #cbd5e1;
-            border-radius: 1rem;
-            background: #fff;
-            box-shadow: 0 12px 40px rgb(15 23 42 / 0.16);
-        }
-        .analytics-panel[hidden], #analytics-settings[hidden] { display: none; }
-        .analytics-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1rem; }
-        .analytics-actions button {
-            flex: 1 1 auto;
-            min-height: 44px;
-            padding: .5rem .85rem;
-            border: 1px solid #cbd5e1;
-            border-radius: .5rem;
-            font-weight: 600;
-        }
-        .analytics-actions button:hover { background: #f1f5f9; }
-        #analytics-settings { text-decoration: underline; text-underline-offset: .2em; }
     </style>
 </head>
 <body class="antialiased selection:bg-[#0F172A] selection:text-white">
@@ -194,7 +169,7 @@
             <nav class="hidden xl:flex items-center space-x-5 text-[14px] font-medium text-slate-600">
                 <a href="#mandate" class="hover:text-[#0F172A] transition-colors py-2">Four Pillars</a>
                 <a href="#experience" class="hover:text-[#0F172A] transition-colors py-2">Experience</a>
-                <a href="#case-studies" data-case-studies-placement="desktop_nav" class="hover:text-[#0F172A] transition-colors py-2">Case Studies</a>
+                <a href="#case-studies" class="hover:text-[#0F172A] transition-colors py-2">Case Studies</a>
                 <a href="#initiatives" class="hover:text-[#0F172A] transition-colors py-2">Ventures</a>
                 <a href="#capabilities" class="hover:text-[#0F172A] transition-colors py-2">Capabilities</a>
             </nav>
@@ -218,7 +193,7 @@
         <div id="mobile-menu" class="hidden xl:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-5 space-y-1.5 shadow-lg">
             <a href="#mandate" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Four Pillars</a>
             <a href="#experience" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Experience</a>
-            <a href="#case-studies" data-case-studies-placement="mobile_nav" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Case Studies</a>
+            <a href="#case-studies" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Case Studies</a>
                 <a href="#initiatives" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Ventures</a>
             <a href="#capabilities" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Capabilities</a>
             <div class="pt-3 mt-2 border-t border-slate-100 flex gap-2">
@@ -270,7 +245,7 @@
                         <a href="#experience" class="px-6 py-3 rounded-lg bg-[#0F172A] hover:bg-[#1D4ED8] text-white text-sm font-semibold shadow-xs transition-all">
                             Review Leadership Record
                         </a>
-                        <a href="#case-studies" data-case-studies-placement="hero" class="px-6 py-3 rounded-lg bg-white hover:bg-slate-50 text-[#0F172A] border border-slate-200 hover:border-slate-300 text-sm font-semibold transition-all">
+                        <a href="#case-studies" class="px-6 py-3 rounded-lg bg-white hover:bg-slate-50 text-[#0F172A] border border-slate-200 hover:border-slate-300 text-sm font-semibold transition-all">
                             Explore Analytics Case Studies
                         </a>
                     </div>
@@ -811,7 +786,6 @@
                 <!-- Footer Metadata -->
                 <div class="mt-10 pt-7 border-t border-slate-200/80 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-3">
                     <div>© <span id="current-year"></span> Akinola Akintunde. All Rights Reserved.</div>
-                    <button id="analytics-settings" type="button" aria-controls="analytics-panel" aria-expanded="false" hidden>Analytics preferences</button>
                     <div class="font-mono text-[11px] text-slate-400">Senior Digital &amp; Analytics Manager • MBA • Paris, France</div>
                 </div>
             </div>
@@ -854,14 +828,6 @@
     </div>
 
     <!-- ==================== INTERACTIVE & PARALLAX ENGINE ==================== -->
-    <section id="analytics-panel" class="analytics-panel" aria-labelledby="analytics-heading" hidden>
-        <h2 id="analytics-heading" class="font-display font-bold text-lg">Analytics preferences</h2>
-        <p class="text-sm text-slate-600 mt-2">With your permission, Google Analytics measures visits and link clicks. You can change your choice in the footer.</p>
-        <div class="analytics-actions">
-            <button type="button" id="analytics-decline">Decline analytics</button>
-            <button type="button" id="analytics-allow">Allow analytics</button>
-        </div>
-    </section>
     <script src="script.js" defer></script>
 </body>
 </html>
