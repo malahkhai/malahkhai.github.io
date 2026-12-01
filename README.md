@@ -8,6 +8,9 @@ Static GitHub Pages website based on the supplied executive portfolio design, wi
 - `script.js`: parallax, mobile navigation, venture filtering and executive briefs.
 - `theme.css` and `tailwind.config.cjs`: inputs for the compiled `styles.css`.
 - `assets/`: project previews and favicon.
+- `portfolio.css`: shared site styles.
+
+After changing either agent card in `index.html`, run `python3 build-agent-pages.py` to update the standalone `/maxim/` and `/flavie/` pages.
 
 After changing utility classes in the HTML or JavaScript, rebuild the stylesheet:
 

@@ -1,13 +1,15 @@
 (function () {
             "use strict";
 
-            // Some LinkedIn links arrive with the campaign query but without the fragment.
+            // Older share links can arrive without their fragment.
             if (!window.location.hash) {
                 const params = new URLSearchParams(window.location.search);
+                const project = params.get("project") || params.get("utm_content");
                 const campaign = params.get("utm_campaign");
-                if (campaign === "ai_agents_portfolio" || campaign === "featured_projects") {
-                    const project = params.get("utm_content");
-                    const targetId = project === "maxim" || project === "flavie" ? project : "case-studies";
+                const agentCampaign = campaign === "ai_agents_portfolio" || campaign === "featured_projects";
+                const targetId = project === "maxim" || project === "flavie" ? project
+                    : agentCampaign ? "case-studies" : null;
+                if (targetId) {
                     document.getElementById(targetId)?.scrollIntoView({
                         behavior: "instant",
                         block: "start"
