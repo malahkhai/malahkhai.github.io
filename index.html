@@ -86,17 +86,64 @@
         a:focus-visible, button:focus-visible { outline: 3px solid #1D4ED8; outline-offset: 4px; }
         .skip-link { position: fixed; top: -80px; left: 16px; z-index: 100; padding: 12px 18px; background: white; color: #0F172A; border: 1px solid #CBD5E1; }
         .skip-link:focus { top: 12px; }
-        .case-preview img { max-height: 510px; object-fit: cover; object-position: top; }
         @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto !important; } .parallax-layer { transform: none !important; will-change: auto; } *, *::before, *::after { transition: none !important; } }
         .foundation-timeline { margin: 0; padding: 0; list-style: none; }
         .foundation-row { display: grid; grid-template-columns: 160px 32px 1fr; gap: 24px; position: relative; padding-bottom: 36px; }
         .foundation-date { padding-top: 5px; }
         .foundation-node { position: relative; width: 14px; height: 14px; margin: 7px auto 0; border: 2px solid #94A3B8; border-radius: 50%; background: white; }
-        .foundation-node.current { background: #1D4ED8; border-color: #1D4ED8; }
         .foundation-row::before { content: ''; position: absolute; width: 1px; background: #CBD5E1; left: 199.5px; top: 14px; bottom: -14px; }
         .foundation-row:last-child::before { bottom: 0; }
         .foundation-copy { padding-bottom: 4px; }
         @media (max-width: 640px) { .foundation-row { grid-template-columns: 20px 1fr; gap: 12px; padding-left: 0; padding-bottom: 30px; } .foundation-date { grid-column: 2; padding-top: 0; } .foundation-node { position: absolute; left: 3px; top: 0; } .foundation-copy { grid-column: 2; } .foundation-row::before { left: 9.5px; } }
+
+        .linkedin-button { background: #0A66C2; color: #fff; }
+        .linkedin-button:hover { background: #004182; }
+        .school-link { text-decoration: underline; text-underline-offset: .22em; }
+        .school-link:hover { color: #1D4ED8; }
+
+        .agent-section { background: linear-gradient(130deg, #eff6ff, #fff 58%, #ecfdf5); }
+        .agent-grid { display: grid; gap: 1.5rem; }
+        .agent-card { min-width: 0; display: flex; flex-direction: column; border-top: 3px solid var(--agent-accent); }
+        .agent-card--maxim { --agent-accent: #1D4ED8; --agent-wash: #eff6ff; }
+        .agent-card--flavie { --agent-accent: #047857; --agent-wash: #ecfdf5; }
+        .agent-card-heading { display: grid; grid-template-columns: minmax(0, 1fr) clamp(94px, 13vw, 180px); gap: 1rem; align-items: center; background: var(--agent-wash); border-bottom: 1px solid #e2e8f0; }
+        .agent-status { color: var(--agent-accent); font: 600 .75rem/1.4 Inter, sans-serif; margin-bottom: .6rem; }
+        .agent-accent { color: var(--agent-accent); }
+        .agent-thumbnail { display: block; border: 1px solid #cbd5e1; border-radius: .65rem; overflow: hidden; box-shadow: 0 3px 12px #0f172a14; }
+        .agent-thumbnail img { width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: top; }
+        .agent-card-body { display: flex; flex-direction: column; flex: 1; }
+        .agent-card-body > :first-child { margin-top: 0; }
+        .agent-card-body > div { margin-top: auto; padding-top: 1.5rem; }
+        .agent-roadmap { grid-column: 1 / -1; background: #f5f3ff; border-color: #ddd6fe; }
+        @media (min-width: 768px) { .agent-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+        .ventures-section { background: linear-gradient(155deg, #eef2ff, #f8fafc 55%, #f0fdfa); }
+        .initiative-card { border-top: 3px solid var(--venture-accent); background: linear-gradient(160deg, var(--venture-wash), #fff 60%); }
+        .venture-blue { --venture-accent: #2563eb; --venture-wash: #eff6ff; }
+        .venture-green { --venture-accent: #059669; --venture-wash: #ecfdf5; }
+        .venture-indigo { --venture-accent: #6366f1; --venture-wash: #eef2ff; }
+        .venture-amber { --venture-accent: #d97706; --venture-wash: #fffbeb; }
+
+        .skills-layout { display: grid; gap: 1.25rem; }
+        .skills-workflow { display: grid; gap: .75rem; list-style: none; }
+        .skills-card { display: grid; align-content: start; gap: .65rem; padding: 1.5rem; border: 1px solid #dbe5f1; border-radius: 1rem; background: var(--skills-wash); }
+        .skills-card h3 { color: var(--skills-ink); }
+        .skills-card p { color: #334155; }
+        .skills-card--measure { --skills-wash: #eef5ff; --skills-ink: #1e40af; }
+        .skills-card--data { --skills-wash: #eefbf6; --skills-ink: #065f46; }
+        .skills-card--ai { --skills-wash: #f3efff; --skills-ink: #5b21b6; }
+        .skills-card--leadership { --skills-wash: #14213b; --skills-ink: #fff; border-color: #14213b; }
+        .skills-card--leadership p { color: #dbe6f8; }
+        .skills-tags { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .35rem; list-style: none; }
+        .skills-tags li { padding: .3rem .6rem; border: 1px solid #dbe5f1; border-radius: .4rem; background: #fff; font-size: .875rem; }
+        .skills-card--leadership .skills-tags li { background: #263757; border-color: #465674; color: #fff; }
+        @media (min-width: 900px) {
+            .skills-layout { grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr); }
+            .skills-card { padding: 1.75rem; }
+            .skills-workflow .skills-card { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 1.25rem; align-items: start; }
+            .skills-workflow .skills-card p { grid-column: 1; }
+            .skills-workflow .skills-tags { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
+        }
     </style>
 </head>
 <body class="antialiased selection:bg-[#0F172A] selection:text-white">
@@ -129,11 +176,8 @@
 
             <!-- Executive Actions -->
             <div class="hidden sm:flex items-center space-x-3">
-                <a href="https://www.linkedin.com/in/akinolaakintunde" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg border border-slate-200 text-slate-700 hover:text-[#0F172A] hover:border-slate-300 hover:bg-slate-50 text-xs font-semibold transition-all">
+                <a href="https://www.linkedin.com/in/akinolaakintunde" target="_blank" rel="noopener noreferrer" class="linkedin-button text-center px-4 py-2.5 rounded-lg text-sm font-semibold transition-colors">
                     LinkedIn
-                </a>
-                <a href="#contact" class="px-4 py-2 rounded-lg bg-[#0F172A] hover:bg-[#1D4ED8] text-white text-xs font-semibold shadow-xs transition-all">
-                    Executive Inquiry
                 </a>
             </div>
 
@@ -153,8 +197,7 @@
                 <a href="#initiatives" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Ventures</a>
             <a href="#capabilities" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Capabilities</a>
             <div class="pt-3 mt-2 border-t border-slate-100 flex gap-2">
-                <a href="https://www.linkedin.com/in/akinolaakintunde" target="_blank" rel="noopener noreferrer" class="w-1/2 text-center py-2.5 rounded-lg border border-slate-200 text-slate-700 text-xs font-semibold">LinkedIn</a>
-                <a href="#contact" class="mobile-link w-1/2 text-center py-2.5 rounded-lg bg-[#0F172A] text-white text-xs font-semibold">Executive Inquiry</a>
+                <a href="https://www.linkedin.com/in/akinolaakintunde" target="_blank" rel="noopener noreferrer" class="linkedin-button text-center px-4 py-2.5 rounded-lg text-sm font-semibold transition-colors">LinkedIn</a>
             </div>
         </div>
     </header>
@@ -333,60 +376,98 @@
             </div>
             <ol class="foundation-timeline">
                 <li class="foundation-row">
-                    <p class="foundation-date font-mono text-sm text-slate-500">2026 → now</p>
-                    <span class="foundation-node current" aria-hidden="true"></span>
-                    <div class="foundation-copy"><h3 class="font-display font-bold text-xl text-[#0F172A]">Independent <span class="text-base font-medium text-[#1D4ED8]">· AI analytics agents</span></h3><p class="text-base text-slate-600 leading-relaxed mt-2">Designing and shipping Maxim and Flavie: agents that investigate KPI signals and plan marketing budgets.</p></div>
-                </li>
-                <li class="foundation-row">
                     <p class="foundation-date font-mono text-sm text-slate-500">Feb 2024 – Apr 2026</p>
                     <span class="foundation-node" aria-hidden="true"></span>
-                    <div class="foundation-copy"><h3 class="font-display font-bold text-xl text-[#0F172A]">On Location (Endeavor) <span class="text-base font-medium text-[#1D4ED8]">· Senior Digital &amp; Analytics Manager</span></h3><p class="text-base text-slate-600 leading-relaxed mt-2">Global Olympic Programmes, Paris 2024 and Milano Cortina 2026. Led digital analytics and performance for marketing and sales.</p></div>
+                    <div class="foundation-copy">
+                        <h3 class="font-display font-bold text-xl text-[#0F172A]">On Location (Endeavor)</h3>
+                        <p class="text-base font-medium text-[#1D4ED8] mt-1">Senior Digital &amp; Analytics Manager, Global Olympic Programmes</p>
+                        <p class="text-base text-slate-600 leading-relaxed mt-2">Owned the analytics roadmap, GA4 and GTM measurement, and commercial reporting across Olympic hospitality properties.</p>
+                    </div>
                 </li>
                 <li class="foundation-row">
-                    <p class="foundation-date font-mono text-sm text-slate-500">Earlier</p>
+                    <p class="foundation-date font-mono text-sm text-slate-500">May 2023 – Oct 2023</p>
                     <span class="foundation-node" aria-hidden="true"></span>
-                    <div class="foundation-copy"><h3 class="font-display font-bold text-xl text-[#0F172A]">Europ Assistance</h3><p class="text-base text-slate-600 leading-relaxed mt-2">Digital analytics and measurement.</p></div>
+                    <div class="foundation-copy">
+                        <h3 class="font-display font-bold text-xl text-[#0F172A]">Europ Assistance</h3>
+                        <p class="text-base font-medium text-[#1D4ED8] mt-1">Digital Performance Analyst</p>
+                        <p class="text-base text-slate-600 leading-relaxed mt-2">Built the eClaims measurement strategy and dashboards to show where customers dropped out of the claims journey.</p>
+                    </div>
                 </li>
                 <li class="foundation-row">
-                    <p class="foundation-date font-mono text-sm text-slate-500">Earlier</p>
+                    <p class="foundation-date font-mono text-sm text-slate-500">Feb 2023 – May 2023</p>
                     <span class="foundation-node" aria-hidden="true"></span>
-                    <div class="foundation-copy"><h3 class="font-display font-bold text-xl text-[#0F172A]">Dentsu</h3><p class="text-base text-slate-600 leading-relaxed mt-2">Marketing analytics and performance for agency clients.</p></div>
+                    <div class="foundation-copy">
+                        <h3 class="font-display font-bold text-xl text-[#0F172A]">Dolead</h3>
+                        <p class="text-base font-medium text-[#1D4ED8] mt-1">Digital Performance Analyst</p>
+                        <p class="text-base text-slate-600 leading-relaxed mt-2">Analysed website and paid media performance and used funnel tests to inform client campaign and budget decisions.</p>
+                    </div>
                 </li>
                 <li class="foundation-row">
-                    <p class="foundation-date font-mono text-sm text-slate-500">Earlier</p>
+                    <p class="foundation-date font-mono text-sm text-slate-500">2022 – 2023</p>
                     <span class="foundation-node" aria-hidden="true"></span>
-                    <div class="foundation-copy"><h3 class="font-display font-bold text-xl text-[#0F172A]">GTBank</h3><p class="text-base text-slate-600 leading-relaxed mt-2">Led a team of 5 analysts; built attribution models.</p></div>
+                    <div class="foundation-copy">
+                        <h3 class="font-display font-bold text-xl text-[#0F172A]"><a class="school-link" href="https://www.emlv.fr/">École de Management Léonard de Vinci (EMLV)</a></h3>
+                        <p class="text-base font-medium text-[#1D4ED8] mt-1">MBA in Digital Strategy &amp; Transformation</p>
+                    </div>
                 </li>
                 <li class="foundation-row">
-                    <p class="foundation-date font-mono text-sm text-slate-500">Earlier</p>
+                    <p class="foundation-date font-mono text-sm text-slate-500">Aug 2021 – Nov 2022</p>
                     <span class="foundation-node" aria-hidden="true"></span>
-                    <div class="foundation-copy"><h3 class="font-display font-bold text-xl text-[#0F172A]">Contagious128</h3><p class="text-base text-slate-600 leading-relaxed mt-2">Digital and marketing analytics.</p></div>
+                    <div class="foundation-copy">
+                        <h3 class="font-display font-bold text-xl text-[#0F172A]">Guaranty Trust Bank Ltd (GTBank)</h3>
+                        <p class="text-base font-medium text-[#1D4ED8] mt-1">Head of Digital Performance &amp; Analytics</p>
+                        <p class="text-base text-slate-600 leading-relaxed mt-2">Led digital analytics across four African markets and managed five direct reports. Standardised measurement and introduced automated executive dashboards.</p>
+                    </div>
                 </li>
                 <li class="foundation-row">
-                    <p class="foundation-date font-mono text-sm text-slate-500">Education</p>
+                    <p class="foundation-date font-mono text-sm text-slate-500">Jul 2019 – Aug 2021</p>
                     <span class="foundation-node" aria-hidden="true"></span>
-                    <div class="foundation-copy"><h3 class="font-display font-bold text-xl text-[#0F172A]">MBA <span class="text-base font-medium text-[#1D4ED8]">· EMLV Paris</span></h3><p class="text-base text-slate-600 leading-relaxed mt-2">Languages: English · French (A2, improving)</p></div>
+                    <div class="foundation-copy">
+                        <h3 class="font-display font-bold text-xl text-[#0F172A]">Dentsu</h3>
+                        <p class="text-base font-medium text-[#1D4ED8] mt-1">Senior Digital Marketing &amp; Analytics Manager</p>
+                        <p class="text-base text-slate-600 leading-relaxed mt-2">Led analytics and performance strategy for multinational clients and turned campaign evidence into media and budget recommendations.</p>
+                    </div>
+                </li>
+                <li class="foundation-row">
+                    <p class="foundation-date font-mono text-sm text-slate-500">Sep 2015 – Jul 2019</p>
+                    <span class="foundation-node" aria-hidden="true"></span>
+                    <div class="foundation-copy">
+                        <h3 class="font-display font-bold text-xl text-[#0F172A]">Amplify Digital Agency</h3>
+                        <p class="text-base font-medium text-[#1D4ED8] mt-1">Senior Digital Analyst &amp; Media Planner</p>
+                    </div>
+                </li>
+                <li class="foundation-row">
+                    <p class="foundation-date font-mono text-sm text-slate-500">Jan 2012 – Aug 2015</p>
+                    <span class="foundation-node" aria-hidden="true"></span>
+                    <div class="foundation-copy">
+                        <h3 class="font-display font-bold text-xl text-[#0F172A]">Contagious128</h3>
+                        <p class="text-base font-medium text-[#1D4ED8] mt-1">Assistant Digital Media Planner</p>
+                    </div>
                 </li>
             </ol>
         </div>
     </section>
 
-    <section id="case-studies" class="py-24 bg-white border-b border-slate-200/80">
+    <section id="case-studies" class="py-24 agent-section border-b border-slate-200/80">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-3xl mb-12">
                 <p class="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#1D4ED8]">Documented Analytics &amp; AI Portfolio</p>
                 <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-[#0F172A] tracking-tight mt-3">Two AI agents, live today. One in development.</h2>
                 <p class="text-base text-slate-600 mt-4 leading-relaxed">I built the tools I wished we’d had: a way to turn performance signals into structured investigations, and budget questions into evidence-backed scenarios. Maxim and Flavie put that approach into practice through public demos. Executive Co-pilot is the next step.</p>
             </div>
-            <div class="space-y-10">
-                <article class="surface-card rounded-2xl overflow-hidden grid grid-cols-1 lg:grid-cols-2">
-                    <a href="https://github.com/malahkhai/analytics-ai-portfolio/blob/main/case-studies/01-signal-investigator/README.md" class="case-preview bg-slate-50 p-6 sm:p-8 border-b lg:border-b-0 lg:border-r border-slate-200" aria-label="Read Maxim's complete GitHub README">
-                        <div class="flex justify-between gap-4 mb-6"><span class="font-display font-bold text-lg text-[#0F172A]">Maxim</span><span class="font-mono text-xs text-slate-500 self-center">Live public demo</span></div>
-                        <img src="assets/maxim.jpg" alt="Maxim executive report showing ecommerce investigation findings" width="1280" height="980" loading="lazy" class="w-full rounded-lg border border-slate-200 shadow-sm">
-                    </a>
-                    <div class="p-6 sm:p-8">
-                        <h3 class="font-display font-bold text-2xl text-[#0F172A]"><a href="https://github.com/malahkhai/analytics-ai-portfolio/blob/main/case-studies/01-signal-investigator/README.md">Maxim</a></h3>
-                        <p class="font-semibold text-base text-[#1D4ED8] mt-1">Analytics Investigation Agent</p>
+            <div class="agent-grid">
+                <article class="surface-card agent-card agent-card--maxim rounded-2xl overflow-hidden">
+                    <div class="agent-card-heading p-6">
+                        <div>
+                            <p class="agent-status">Live public demo</p>
+                            <h3 class="font-display font-bold text-2xl text-[#0F172A]"><a href="https://github.com/malahkhai/analytics-ai-portfolio/blob/main/case-studies/01-signal-investigator/README.md">Maxim</a></h3>
+                            <p class="font-semibold text-base agent-accent mt-1">Analytics Investigation Agent</p>
+                        </div>
+                        <a href="https://github.com/malahkhai/analytics-ai-portfolio/blob/main/case-studies/01-signal-investigator/README.md" class="agent-thumbnail" aria-label="Read Maxim's complete GitHub README">
+                            <img src="assets/maxim.jpg" alt="Maxim executive report showing ecommerce investigation findings" width="1280" height="980" loading="lazy">
+                        </a>
+                    </div>
+                    <div class="agent-card-body p-6">
                         <p class="text-base text-slate-600 leading-relaxed mt-4">An ecommerce investigation workflow that combines deterministic anomaly detection, bounded AI analysis and an executive report to explain what changed and what should be investigated next.</p>
                         <dl class="mt-5 space-y-4 text-base leading-relaxed"><div><dt class="font-semibold text-[#0F172A]">Business relevance</dt><dd class="text-slate-600 mt-1">Connects traffic, purchase efficiency and financial context so stakeholders can prioritize analytical follow-up with supporting evidence.</dd></div><div><dt class="font-semibold text-[#0F172A]">Why I built it</dt><dd class="text-slate-600 mt-1">I built Maxim to bridge the gap between a performance alert and a reviewable business investigation, with explicit thresholds, evidence checks and proposed next steps.</dd></div></dl>
                         <p class="text-sm text-slate-500 mt-5">GA4 · BigQuery · dbt · Python · Gemini · Streamlit</p>
@@ -394,14 +475,18 @@
                         <p class="text-sm text-slate-500 leading-relaxed mt-5">Historical public GA4 data. The live demo is a published report snapshot; controlled scenarios are labeled separately and hypotheses are not established causes.</p>
                     </div>
                 </article>
-                <article class="surface-card rounded-2xl overflow-hidden grid grid-cols-1 lg:grid-cols-2">
-                    <a href="https://github.com/malahkhai/analytics-ai-portfolio/blob/main/case-studies/02-marketing-performance-agent/README.md" class="case-preview bg-slate-50 p-6 sm:p-8 border-b lg:border-b-0 lg:border-r border-slate-200" aria-label="Read Flavie's complete GitHub README">
-                        <div class="flex justify-between gap-4 mb-6"><span class="font-display font-bold text-lg text-[#0F172A]">Flavie</span><span class="font-mono text-xs text-slate-500 self-center">Live public demo</span></div>
-                        <img src="assets/flavie.jpg" alt="Flavie marketing performance dashboard with executive findings" width="1280" height="980" loading="lazy" class="w-full rounded-lg border border-slate-200 shadow-sm">
-                    </a>
-                    <div class="p-6 sm:p-8">
-                        <h3 class="font-display font-bold text-2xl text-[#0F172A]"><a href="https://github.com/malahkhai/analytics-ai-portfolio/blob/main/case-studies/02-marketing-performance-agent/README.md">Flavie</a></h3>
-                        <p class="font-semibold text-base text-[#1D4ED8] mt-1">Marketing Performance &amp; Budget Allocation Agent</p>
+                <article class="surface-card agent-card agent-card--flavie rounded-2xl overflow-hidden">
+                    <div class="agent-card-heading p-6">
+                        <div>
+                            <p class="agent-status">Live public demo</p>
+                            <h3 class="font-display font-bold text-2xl text-[#0F172A]"><a href="https://github.com/malahkhai/analytics-ai-portfolio/blob/main/case-studies/02-marketing-performance-agent/README.md">Flavie</a></h3>
+                            <p class="font-semibold text-base agent-accent mt-1">Marketing Performance &amp; Budget Allocation Agent</p>
+                        </div>
+                        <a href="https://github.com/malahkhai/analytics-ai-portfolio/blob/main/case-studies/02-marketing-performance-agent/README.md" class="agent-thumbnail" aria-label="Read Flavie's complete GitHub README">
+                            <img src="assets/flavie.jpg" alt="Flavie marketing performance dashboard with executive findings" width="1280" height="980" loading="lazy">
+                        </a>
+                    </div>
+                    <div class="agent-card-body p-6">
                         <p class="text-base text-slate-600 leading-relaxed mt-4">A marketing decision workspace for investigating 30 campaigns across six paid channels and comparing constrained budget options against commercial objectives.</p>
                         <dl class="mt-5 space-y-4 text-base leading-relaxed"><div><dt class="font-semibold text-[#0F172A]">Business relevance</dt><dd class="text-slate-600 mt-1">Helps marketing stakeholders challenge their spend mix, compare investment alternatives and understand the contribution trade-offs before allocating additional budget.</dd></div><div><dt class="font-semibold text-[#0F172A]">Why I built it</dt><dd class="text-slate-600 mt-1">I built Flavie to move beyond retrospective ROAS reporting and demonstrate a transparent connection between campaign evidence, commercial objectives and investment scenarios.</dd></div></dl>
                         <p class="text-sm text-slate-500 mt-5">Python · BigQuery · dbt · Gemini · Streamlit</p>
@@ -409,7 +494,7 @@
                         <p class="text-sm text-slate-500 leading-relaxed mt-5">Synthetic campaign and CRM data. Budget outcomes are modeled comparisons, rather than realized client uplift or guaranteed returns.</p>
                     </div>
                 </article>
-                <article class="surface-card rounded-2xl p-6 sm:p-8 bg-slate-50" id="executive-copilot">
+                <article class="surface-card agent-roadmap rounded-2xl p-6 sm:p-8" id="executive-copilot">
                     <div class="flex flex-wrap items-center justify-between gap-4 mb-5"><p class="font-mono text-xs font-semibold uppercase tracking-wider text-[#4338CA]">Next in the portfolio</p><span class="px-3 py-1 rounded-full bg-indigo-50 border border-indigo-200 text-sm font-semibold text-[#4338CA]">In development</span></div>
                     <h3 class="font-display font-bold text-2xl text-[#0F172A]">Executive Co-pilot</h3>
                     <p class="font-semibold text-base text-[#1D4ED8] mt-2">A conversation with your data, backed by evidence.</p>
@@ -421,7 +506,7 @@
         </div>
     </section>
 
-    <section id="initiatives" class="py-24 bg-[#F8FAFC] border-b border-slate-200/80">
+    <section id="initiatives" class="py-24 ventures-section border-b border-slate-200/80">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
             <!-- Header & Segmented Filter Control -->
@@ -454,7 +539,7 @@
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="initiatives-grid">
 
                 <!-- 1. LA28 Predictive Revenue Engine -->
-                <article class="initiative-card surface-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between" data-category="enterprise">
+                <article class="initiative-card venture-blue surface-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between" data-category="enterprise">
                     <div>
                         <div class="flex items-center justify-between gap-2 mb-4">
                             <span class="font-mono text-[11px] font-semibold px-2.5 py-1 rounded-md bg-blue-50 text-[#1D4ED8]">
@@ -481,7 +566,7 @@
                 </article>
 
                 <!-- 2. UTM Govern -->
-                <article class="initiative-card surface-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between" data-category="enterprise">
+                <article class="initiative-card venture-green surface-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between" data-category="enterprise">
                     <div>
                         <div class="flex items-center justify-between gap-2 mb-4">
                             <span class="font-mono text-[11px] font-semibold px-2.5 py-1 rounded-md bg-emerald-50 text-[#047857]">
@@ -508,7 +593,7 @@
                 </article>
 
                 <!-- 3. ReplyPass -->
-                <article class="initiative-card surface-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between" data-category="ventures">
+                <article class="initiative-card venture-indigo surface-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between" data-category="ventures">
                     <div>
                         <div class="flex items-center justify-between gap-2 mb-4">
                             <span class="font-mono text-[11px] font-semibold px-2.5 py-1 rounded-md bg-indigo-50 text-[#4338CA]">
@@ -535,7 +620,7 @@
                 </article>
 
                 <!-- 4. MoveAtlas -->
-                <article class="initiative-card surface-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between" data-category="ventures">
+                <article class="initiative-card venture-blue surface-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between" data-category="ventures">
                     <div>
                         <div class="flex items-center justify-between gap-2 mb-4">
                             <span class="font-mono text-[11px] font-semibold px-2.5 py-1 rounded-md bg-blue-50 text-[#1D4ED8]">
@@ -562,7 +647,7 @@
                 </article>
 
                 <!-- 5. Sayylo -->
-                <article class="initiative-card surface-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between" data-category="ventures">
+                <article class="initiative-card venture-amber surface-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between" data-category="ventures">
                     <div>
                         <div class="flex items-center justify-between gap-2 mb-4">
                             <span class="font-mono text-[11px] font-semibold px-2.5 py-1 rounded-md bg-amber-50 text-[#B45309]">
@@ -589,7 +674,7 @@
                 </article>
 
                 <!-- 6. Renewed Faith -->
-                <article class="initiative-card surface-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between" data-category="ventures">
+                <article class="initiative-card venture-green surface-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between" data-category="ventures">
                     <div>
                         <div class="flex items-center justify-between gap-2 mb-4">
                             <span class="font-mono text-[11px] font-semibold px-2.5 py-1 rounded-md bg-emerald-50 text-[#047857]">
@@ -623,11 +708,52 @@
     <section id="capabilities" class="py-24 bg-white border-b border-slate-200/80">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-3xl mb-12"><p class="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#4338CA]">Skills &amp; Stack</p><h2 class="font-display font-extrabold text-3xl sm:text-4xl text-[#0F172A] tracking-tight mt-3">Measurement first. AI on top.</h2><p class="text-base text-slate-600 leading-relaxed mt-4">Reliable measurement is the foundation of my work. I build the data and reporting layer first, then apply AI to investigate, explain and support decisions.</p></div>
-            <div class="rounded-2xl border border-slate-200/90 bg-white shadow-xs grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
-                <article class="p-6 sm:p-7"><h3 class="font-mono text-sm font-semibold uppercase tracking-wider text-[#1D4ED8] border-b border-slate-200 pb-4 mb-5">Measurement</h3><div class="flex flex-wrap gap-2"><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">GA4</span><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">GTM</span><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">Attribution</span><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">Measurement frameworks</span><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">Consent</span></div></article>
-                <article class="p-6 sm:p-7"><h3 class="font-mono text-sm font-semibold uppercase tracking-wider text-[#1D4ED8] border-b border-slate-200 pb-4 mb-5">Data &amp; BI</h3><div class="flex flex-wrap gap-2"><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">SQL</span><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">BigQuery</span><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">Snowflake</span><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">Tableau</span><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">Power BI</span><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">Looker Studio</span></div></article>
-                <article class="p-6 sm:p-7"><h3 class="font-mono text-sm font-semibold uppercase tracking-wider text-[#1D4ED8] border-b border-slate-200 pb-4 mb-5">AI Agents</h3><div class="flex flex-wrap gap-2"><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">Python</span><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">LLM APIs</span><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">Vertex AI</span><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">Forecasting (ARIMA)</span></div></article>
-                <article class="p-6 sm:p-7"><h3 class="font-mono text-sm font-semibold uppercase tracking-wider text-[#1D4ED8] border-b border-slate-200 pb-4 mb-5">Leadership &amp; Craft</h3><div class="flex flex-wrap gap-2"><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">Executive reporting</span><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">KPI definitions</span><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">Tracking &amp; tagging plans</span><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">Team leadership</span></div></article>
+            <div class="skills-layout">
+                <ol class="skills-workflow">
+                <li class="skills-card skills-card--measure">
+                        <h3 class="font-display font-bold text-xl">Measurement</h3>
+                        <p class="text-base leading-relaxed">Define the metrics and capture the events that explain performance.</p>
+                        <ul class="skills-tags">
+                            <li>GA4</li>
+                            <li>GTM</li>
+                            <li>Attribution</li>
+                            <li>Measurement frameworks</li>
+                            <li>Consent</li>
+                        </ul>
+                </li>
+                <li class="skills-card skills-card--data">
+                        <h3 class="font-display font-bold text-xl">Data &amp; BI</h3>
+                        <p class="text-base leading-relaxed">Model the data and make it available in reports teams can use.</p>
+                        <ul class="skills-tags">
+                            <li>SQL</li>
+                            <li>BigQuery</li>
+                            <li>Snowflake</li>
+                            <li>Tableau</li>
+                            <li>Power BI</li>
+                            <li>Looker Studio</li>
+                        </ul>
+                </li>
+                <li class="skills-card skills-card--ai">
+                        <h3 class="font-display font-bold text-xl">AI &amp; forecasting</h3>
+                        <p class="text-base leading-relaxed">Investigate signals, compare scenarios and explain the evidence behind recommendations.</p>
+                        <ul class="skills-tags">
+                            <li>Python</li>
+                            <li>LLM APIs</li>
+                            <li>Vertex AI</li>
+                            <li>Forecasting (ARIMA)</li>
+                        </ul>
+                </li>
+                </ol>
+                <aside class="skills-card skills-card--leadership">
+                        <h3 class="font-display font-bold text-xl">Leadership &amp; governance</h3>
+                        <p class="text-base leading-relaxed">Set KPI definitions and tracking standards, assign ownership and communicate decisions.</p>
+                        <ul class="skills-tags">
+                            <li>Executive reporting</li>
+                            <li>KPI definitions</li>
+                            <li>Tracking &amp; tagging plans</li>
+                            <li>Team leadership</li>
+                        </ul>
+                </aside>
             </div>
         </div>
     </section>
@@ -655,10 +781,10 @@
 
                     <!-- Right: Direct Actions -->
                     <div class="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col xl:flex-row items-stretch sm:items-center lg:items-stretch xl:items-center lg:justify-end gap-3">
-                        <a href="https://www.linkedin.com/in/akinolaakintunde" target="_blank" rel="noopener noreferrer" class="text-center px-6 py-3.5 rounded-lg bg-[#0F172A] hover:bg-[#1D4ED8] text-white text-xs font-semibold uppercase tracking-wider shadow-xs transition-all">
+                        <a href="https://www.linkedin.com/in/akinolaakintunde" target="_blank" rel="noopener noreferrer" class="linkedin-button text-center px-6 py-3.5 rounded-lg text-xs font-semibold uppercase tracking-wider shadow-xs transition-colors">
                             Connect on LinkedIn
                         </a>
-                        <a href="https://github.com/malahkhai" class="px-6 py-3.5 rounded-lg bg-white hover:bg-slate-50 text-[#0F172A] border border-slate-200 hover:border-slate-300 text-xs font-semibold uppercase tracking-wider transition-all">GitHub Portfolio</a>
+                        <a href="https://github.com/malahkhai/analytics-ai-portfolio" class="px-6 py-3.5 rounded-lg bg-white hover:bg-slate-50 text-[#0F172A] border border-slate-200 hover:border-slate-300 text-xs font-semibold uppercase tracking-wider transition-all">GitHub Portfolio</a>
                     </div>
 
                 </div>
