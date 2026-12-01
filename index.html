@@ -488,20 +488,28 @@
                         </a>
                     </div>
                     <div class="agent-card-body p-6">
-                        <p class="text-base text-slate-600 leading-relaxed mt-4">Maxim flags revenue and KPI anomalies, investigates possible causes using the available evidence, and produces an executive-ready report with findings and recommended next steps.</p>
+                        <p class="text-base text-slate-600 leading-relaxed mt-4">Maxim is an AI-powered investigation agent that detects ecommerce performance anomalies, assesses their potential financial impact, and helps teams decide what to investigate first.</p>
                         <dl class="mt-5 space-y-4 text-base leading-relaxed">
                             <div>
                                 <dt class="font-semibold text-[#0F172A]">Business relevance</dt>
-                                <dd class="text-slate-600 mt-1">Teams can see what changed, put the revenue impact in context, and prioritize which explanations to test.</dd>
+                                <dd class="text-slate-600 mt-1">Teams get an executive summary of what changed, the revenue context, and a prioritized list of hypotheses and recommended next steps.</dd>
                             </div>
                             <div>
                                 <dt class="font-semibold text-[#0F172A]">Why I built it</dt>
                                 <dd class="text-slate-600 mt-1">I built Maxim after working on Olympic analytics. The goal was to bring the first investigation down from hours of manual digging to minutes.</dd>
                             </div>
+                            <div>
+                                <dt class="font-semibold text-[#0F172A]">How it works</dt>
+                                <dd class="text-slate-600 mt-1">BigQuery and dbt prepare the GA4 sample data. Python applies explainable detection rules and calculates financial comparisons. Gemini uses tool calls to investigate the evidence and summarize possible causes.</dd>
+                            </div>
+                            <div>
+                                <dt class="font-semibold text-[#0F172A]">Stakeholder reporting</dt>
+                                <dd class="text-slate-600 mt-1">The live Streamlit interface lets stakeholders explore the performance report, export it as a PDF, and preview an email summary.</dd>
+                            </div>
                         </dl>
                         <p class="text-sm text-slate-500 mt-5">GA4 · BigQuery · dbt · Python · Gemini · Streamlit</p>
                         <div class="flex flex-wrap gap-3 mt-6"><a href="https://github.com/malahkhai/analytics-ai-portfolio/blob/main/case-studies/01-signal-investigator/README.md" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-lg bg-[#0F172A] hover:bg-[#1D4ED8] text-white text-sm font-semibold transition-colors">Read GitHub Case Study</a><a href="https://maxim-signal-investigator.streamlit.app/?window=all&amp;date=2020-12-07" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-lg border border-slate-200 text-[#0F172A] hover:bg-slate-50 text-sm font-semibold transition-colors">Explore Live Demo</a></div>
-                        <p class="text-sm text-slate-500 leading-relaxed mt-5">The public demo shows a report snapshot based on historical GA4 data. The report labels modeled scenarios and lists hypotheses for teams to verify.</p>
+                        <p class="text-sm text-slate-500 leading-relaxed mt-5">The public demo uses a report snapshot from a reproducible case study built on historical public GA4 data. Modeled scenarios are labeled separately. The latest documented local run passed 118 automated tests.</p>
                     </div>
                 </article>
                 <article class="surface-card agent-card agent-card--flavie rounded-2xl overflow-hidden">
