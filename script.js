@@ -1,6 +1,20 @@
 (function () {
             "use strict";
 
+            // Some LinkedIn links arrive with the campaign query but without the fragment.
+            if (!window.location.hash) {
+                const params = new URLSearchParams(window.location.search);
+                const campaign = params.get("utm_campaign");
+                if (campaign === "ai_agents_portfolio" || campaign === "featured_projects") {
+                    const project = params.get("utm_content");
+                    const targetId = project === "maxim" || project === "flavie" ? project : "case-studies";
+                    document.getElementById(targetId)?.scrollIntoView({
+                        behavior: "instant",
+                        block: "start"
+                    });
+                }
+            }
+
             // Dynamic copyright year
             var yearEl = document.getElementById("current-year");
             if (yearEl) {
