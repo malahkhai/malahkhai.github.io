@@ -40,7 +40,7 @@
   function update() {
     scheduled = false;
     const desktop = window.innerWidth > 780;
-    const marker = desktop ? 180 : 200;
+    const marker = document.querySelector('header').getBoundingClientRect().height + 70;
     let current = sections[0];
     sections.forEach(section => {
       if (section.getBoundingClientRect().top <= marker) current = section;
