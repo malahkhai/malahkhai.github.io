@@ -88,6 +88,15 @@
         .skip-link:focus { top: 12px; }
         .case-preview img { max-height: 510px; object-fit: cover; object-position: top; }
         @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto !important; } .parallax-layer { transform: none !important; will-change: auto; } *, *::before, *::after { transition: none !important; } }
+        .foundation-timeline { margin: 0; padding: 0; list-style: none; }
+        .foundation-row { display: grid; grid-template-columns: 160px 32px 1fr; gap: 24px; position: relative; padding-bottom: 36px; }
+        .foundation-date { padding-top: 5px; }
+        .foundation-node { position: relative; width: 14px; height: 14px; margin: 7px auto 0; border: 2px solid #94A3B8; border-radius: 50%; background: white; }
+        .foundation-node.current { background: #1D4ED8; border-color: #1D4ED8; }
+        .foundation-row::before { content: ''; position: absolute; width: 1px; background: #CBD5E1; left: 199.5px; top: 14px; bottom: -14px; }
+        .foundation-row:last-child::before { bottom: 0; }
+        .foundation-copy { padding-bottom: 4px; }
+        @media (max-width: 640px) { .foundation-row { grid-template-columns: 20px 1fr; gap: 12px; padding-left: 0; padding-bottom: 30px; } .foundation-date { grid-column: 2; padding-top: 0; } .foundation-node { position: absolute; left: 3px; top: 0; } .foundation-copy { grid-column: 2; } .foundation-row::before { left: 9.5px; } }
     </style>
 </head>
 <body class="antialiased selection:bg-[#0F172A] selection:text-white">
@@ -276,348 +285,103 @@
     <!-- ==================== EXECUTIVE MANDATE / LEADERSHIP PROFILE ==================== -->
     <section id="mandate" class="py-24 bg-[#F8FAFC] border-y border-slate-200/80">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
-
-                <!-- Left Column: Editorial Intro (4 Cols) -->
-                <div class="lg:col-span-4 space-y-4">
-                    <span class="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#047857]">Four Leadership Pillars</span>
-                    <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-[#0F172A] tracking-tight leading-snug">
-                        Accountable Analytics Leadership for High-Stakes Commercial Environments
-                    </h2>
-                    <p class="text-sm sm:text-[15px] text-slate-600 leading-relaxed">
-                        Operating at the intersection of Enterprise Business Intelligence, Commercial Revenue Operations, and Applied AI—partnering directly with VPs, Managing Directors, and C-Suite stakeholders to turn fragmented data into boardroom-defensible growth decisions.
-                    </p>
-                </div>
-
-                <div class="lg:col-span-8 bg-white rounded-2xl border border-slate-200/90 shadow-xs divide-y divide-slate-200/80" aria-label="Four leadership pillars">
-                    <article class="p-6 sm:p-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <p class="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#047857]">Four Leadership Pillars</p>
+                <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-[#0F172A] tracking-tight leading-snug mt-3">Accountable Analytics Leadership for High-Stakes Commercial Environments</h2>
+                <p class="text-base text-slate-600 leading-relaxed mt-4">I connect commercial measurement, investment decisions, data intelligence and clear ownership to turn fragmented evidence into decisions that leaders can defend.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6" aria-label="Four leadership pillars">
+                <article class="surface-card rounded-2xl p-6 sm:p-8">
+                    <span class="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-slate-100 font-mono text-lg font-semibold text-[#1D4ED8] mb-5" aria-label="Pillar 1">01</span>
                         <p class="font-mono text-xs font-semibold uppercase tracking-wider text-[#1D4ED8] mb-2">Connecting investment to revenue</p>
                         <h3 class="font-display font-bold text-xl text-[#0F172A]">Commercial Attribution</h3>
                         <p class="text-base text-slate-600 leading-relaxed mt-3">I connect digital behavior, campaign investment and CRM outcomes to explain how commercial performance is measured. My focus is attribution that leaders can trace, challenge and use—while keeping attributed revenue distinct from proven incremental impact.</p>
-                    </article>
-                    <article class="p-6 sm:p-8">
+
+                </article>
+                <article class="surface-card rounded-2xl p-6 sm:p-8">
+                    <span class="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-slate-100 font-mono text-lg font-semibold text-[#1D4ED8] mb-5" aria-label="Pillar 2">02</span>
                         <p class="font-mono text-xs font-semibold uppercase tracking-wider text-[#B45309] mb-2">Making investment trade-offs explicit</p>
                         <h3 class="font-display font-bold text-xl text-[#0F172A]">Capital Allocation</h3>
                         <p class="text-base text-slate-600 leading-relaxed mt-3">I bring commercial context to budget decisions, weighing contribution, objectives and channel constraints alongside historical performance. I use scenario comparisons to help teams question the current spend mix and decide what to validate before committing capital.</p>
-                    </article>
-                    <article class="p-6 sm:p-8">
+
+                </article>
+                <article class="surface-card rounded-2xl p-6 sm:p-8">
+                    <span class="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-slate-100 font-mono text-lg font-semibold text-[#1D4ED8] mb-5" aria-label="Pillar 3">03</span>
                         <p class="font-mono text-xs font-semibold uppercase tracking-wider text-[#4338CA] mb-2">Turning evidence into decisions</p>
                         <h3 class="font-display font-bold text-xl text-[#0F172A]">Data &amp; Intelligence</h3>
                         <p class="text-base text-slate-600 leading-relaxed mt-3">I bring together data modeling, business intelligence and applied AI to turn fragmented signals into useful insight. I build workflows that connect reliable metrics with investigation, clear explanations and practical next steps for business stakeholders.</p>
-                    </article>
-                    <article class="p-6 sm:p-8">
+
+                </article>
+                <article class="surface-card rounded-2xl p-6 sm:p-8">
+                    <span class="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-slate-100 font-mono text-lg font-semibold text-[#1D4ED8] mb-5" aria-label="Pillar 4">04</span>
                         <p class="font-mono text-xs font-semibold uppercase tracking-wider text-[#047857] mb-2">Accountability from definition to delivery</p>
                         <h3 class="font-display font-bold text-xl text-[#0F172A]">Governance &amp; Ownership</h3>
                         <p class="text-base text-slate-600 leading-relaxed mt-3">I take ownership of the foundations behind trusted analytics: metric definitions, measurement standards, data quality and clear responsibilities. I align stakeholders around consistent evidence and keep assumptions, limitations and human review visible as analytical systems evolve.</p>
-                    </article>
-                </div>
 
+                </article>
             </div>
         </div>
     </section>
 
     <!-- ==================== EXECUTIVE CAREER PROGRESSION (ALTERNATING LEFT-RIGHT) ==================== -->
     <section id="experience" class="relative py-24 bg-white border-b border-slate-200/80 overflow-hidden">
-        <!-- Subtle Parallax Grid -->
         <div class="parallax-layer absolute inset-0 bg-architectural-grid opacity-50 pointer-events-none" data-speed="0.06"></div>
-
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <!-- Section Header -->
-            <div class="text-center max-w-2xl mx-auto mb-20">
-                <span class="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-[#1D4ED8]">Chronological Leadership Record</span>
-                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-[#0F172A] tracking-tight mt-2.5">
-                    Executive Career Progression
-                </h2>
-                <p class="text-slate-600 mt-3 text-base">
-                    A decade of progressive leadership delivering measurable commercial attribution, cross-market organizational scale, and award-winning strategic intelligence.
-                </p>
+            <div class="max-w-3xl mb-14">
+                <p class="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#1D4ED8]">Experience</p>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-[#0F172A] tracking-tight mt-3">Where the foundations were built.</h2>
             </div>
-
-            <!-- Alternating Left-Right Desktop Timeline / Clean Stacked Mobile Rail -->
-            <div class="relative">
-                <!-- Central Architectural Spine -->
-                <div class="progression-spine absolute left-4 lg:left-1/2 top-2 bottom-2 w-[2px] rounded-full lg:-translate-x-1/2"></div>
-
-                <div class="space-y-12 lg:space-y-16">
-
-                    <!-- MILESTONE 1 (LEFT ON DESKTOP): On Location -->
-                    <div class="relative flex flex-col lg:flex-row lg:justify-between items-start lg:items-center w-full">
-                        <!-- Spine Node -->
-                        <div class="absolute left-4 lg:left-1/2 top-8 lg:top-1/2 -translate-x-1/2 lg:-translate-y-1/2 w-4 h-4 rounded-full bg-[#1D4ED8] ring-4 ring-white shadow-[0_0_0_1px_rgba(29,78,216,0.3)] z-20"></div>
-
-                        <!-- Left Card -->
-                        <div class="w-full pl-11 lg:pl-0 lg:w-[calc(50%-2.5rem)]">
-                            <div class="surface-card rounded-2xl p-6 sm:p-7">
-                                <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
-                                    <span class="inline-flex items-center gap-1.5 font-mono text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md bg-blue-50 text-[#1D4ED8]">
-                                        <span class="w-1.5 h-1.5 rounded-full bg-[#1D4ED8]"></span>
-                                        Olympic Hospitality &amp; BI
-                                    </span>
-                                    <span class="font-mono text-xs font-semibold text-slate-900 bg-slate-100 px-2.5 py-1 rounded-md tabular-nums">
-                                        2023 – Present
-                                    </span>
-                                </div>
-
-                                <h3 class="font-display font-bold text-lg sm:text-xl text-[#0F172A] leading-snug">
-                                    Senior Digital &amp; Analytics Manager &amp; Digital Analytics Lead
-                                </h3>
-                                <div class="text-sm font-semibold text-[#1D4ED8] mt-1">
-                                    On Location <span class="text-slate-400 font-normal">• Paris, France</span>
-                                </div>
-
-                                <!-- Inline KPI Strip -->
-                                <div class="grid grid-cols-2 divide-x divide-slate-200 my-5 py-3 px-4 rounded-xl bg-slate-50/90 border border-slate-200/70">
-                                    <div class="pr-3">
-                                        <div class="font-mono font-bold text-sm text-[#1D4ED8]">€200M+ Net Revenue</div>
-                                        <div class="text-[11px] text-slate-500 mt-0.5">Full-Funnel Attribution</div>
-                                    </div>
-                                    <div class="pl-4">
-                                        <div class="font-mono font-bold text-sm text-[#4338CA]">LA28 Forecasting</div>
-                                        <div class="text-[11px] text-slate-500 mt-0.5">Vertex AI &amp; Cortex AI</div>
-                                    </div>
-                                </div>
-
-                                <ul class="space-y-2.5 text-[13.5px] text-slate-600 leading-relaxed">
-                                    <li class="flex items-start gap-2.5">
-                                        <span class="w-1.5 h-1.5 rounded-full bg-[#1D4ED8] mt-2 shrink-0"></span>
-                                        <span>Directed global digital insights and commercial measurement across the <strong class="font-semibold text-[#0F172A]">Paris 2024</strong> and <strong class="font-semibold text-[#0F172A]">Milano-Cortina 2026 Olympic Games</strong>.</span>
-                                    </li>
-                                    <li class="flex items-start gap-2.5">
-                                        <span class="w-1.5 h-1.5 rounded-full bg-[#1D4ED8] mt-2 shrink-0"></span>
-                                        <span>Unified <strong class="font-semibold text-[#0F172A]">GA4, Salesforce, Snowflake, and Looker Studio</strong>, validating <strong class="font-semibold text-[#0F172A]">€200M+ in attributed net revenue</strong>.</span>
-                                    </li>
-                                    <li class="flex items-start gap-2.5">
-                                        <span class="w-1.5 h-1.5 rounded-full bg-[#4338CA] mt-2 shrink-0"></span>
-                                        <span>Architected predictive ML forecasting models (<strong class="font-semibold text-[#0F172A]">Google Vertex AI, Snowflake Cortex AI, Arima Plus</strong>) for <strong class="font-semibold text-[#0F172A]">LA28</strong> demand curves.</span>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-
-                        <!-- Right Opposite Anchor (Desktop) -->
-                        <div class="hidden lg:flex lg:w-[calc(50%-2.5rem)] flex-col justify-center pl-2">
-                            <span class="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-[#1D4ED8]">Current Mandate</span>
-                            <div class="font-display font-bold text-lg text-[#0F172A] mt-1">Paris 2024 • Milano 2026 • LA28</div>
-                            <p class="text-sm text-slate-500 mt-1 max-w-xs leading-relaxed">Global Olympic &amp; Paralympic Games Hospitality Telemetry &amp; Predictive Forecasting</p>
-                        </div>
-                    </div>
-
-                    <!-- MILESTONE 2 (RIGHT ON DESKTOP): Europ Assistance & Dolead Agency -->
-                    <div class="relative flex flex-col lg:flex-row lg:justify-between items-start lg:items-center w-full">
-                        <!-- Spine Node -->
-                        <div class="absolute left-4 lg:left-1/2 top-8 lg:top-1/2 -translate-x-1/2 lg:-translate-y-1/2 w-4 h-4 rounded-full bg-[#4338CA] ring-4 ring-white shadow-[0_0_0_1px_rgba(67,56,202,0.3)] z-20"></div>
-
-                        <!-- Left Opposite Anchor (Desktop) -->
-                        <div class="hidden lg:flex lg:w-[calc(50%-2.5rem)] flex-col items-end text-right justify-center pr-2">
-                            <span class="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-[#4338CA]">European Advisory</span>
-                            <div class="font-display font-bold text-lg text-[#0F172A] mt-1">CRO &amp; Acquisition Diagnostics</div>
-                            <p class="text-sm text-slate-500 mt-1 max-w-xs leading-relaxed">Paris, France • Executive MBA Consulting Residency</p>
-                        </div>
-
-                        <!-- Right Card -->
-                        <div class="w-full pl-11 lg:pl-0 lg:w-[calc(50%-2.5rem)]">
-                            <div class="surface-card rounded-2xl p-6 sm:p-7">
-                                <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
-                                    <span class="inline-flex items-center gap-1.5 font-mono text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md bg-indigo-50 text-[#4338CA]">
-                                        <span class="w-1.5 h-1.5 rounded-full bg-[#4338CA]"></span>
-                                        Strategic Consulting • MBA
-                                    </span>
-                                    <span class="font-mono text-xs font-semibold text-slate-700 bg-slate-100 px-2.5 py-1 rounded-md tabular-nums">
-                                        Feb 2023 – Oct 2023
-                                    </span>
-                                </div>
-
-                                <h3 class="font-display font-bold text-lg sm:text-xl text-[#0F172A] leading-snug">
-                                    Digital Performance Analyst &amp; CRO / Growth Marketing Consultant
-                                </h3>
-                                <div class="text-sm font-semibold text-[#4338CA] mt-1">
-                                    Europ Assistance &amp; Dolead Agency <span class="text-slate-400 font-normal">• Paris, France</span>
-                                </div>
-
-                                <ul class="mt-5 space-y-2.5 text-[13.5px] text-slate-600 leading-relaxed">
-                                    <li class="flex items-start gap-2.5">
-                                        <span class="w-1.5 h-1.5 rounded-full bg-[#4338CA] mt-2 shrink-0"></span>
-                                        <span>Advised senior growth and product stakeholders on conversion rate optimization (CRO), acquisition funnel diagnostics, and experimentation governance during MBA residency in France.</span>
-                                    </li>
-                                    <li class="flex items-start gap-2.5">
-                                        <span class="w-1.5 h-1.5 rounded-full bg-[#4338CA] mt-2 shrink-0"></span>
-                                        <span>Delivered commercial analytics frameworks connecting behavioral user telemetry with customer acquisition cost (CAC) efficiency across European insurance and lead-generation verticals.</span>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- MILESTONE 3 (LEFT ON DESKTOP): Guaranty Trust Bank Ltd (GTBank) -->
-                    <div class="relative flex flex-col lg:flex-row lg:justify-between items-start lg:items-center w-full">
-                        <!-- Spine Node -->
-                        <div class="absolute left-4 lg:left-1/2 top-8 lg:top-1/2 -translate-x-1/2 lg:-translate-y-1/2 w-4 h-4 rounded-full bg-[#047857] ring-4 ring-white shadow-[0_0_0_1px_rgba(4,120,87,0.3)] z-20"></div>
-
-                        <!-- Left Card -->
-                        <div class="w-full pl-11 lg:pl-0 lg:w-[calc(50%-2.5rem)]">
-                            <div class="surface-card rounded-2xl p-6 sm:p-7">
-                                <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
-                                    <span class="inline-flex items-center gap-1.5 font-mono text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md bg-emerald-50 text-[#047857]">
-                                        <span class="w-1.5 h-1.5 rounded-full bg-[#047857]"></span>
-                                        Regional Banking &amp; FinTech
-                                    </span>
-                                    <span class="font-mono text-xs font-semibold text-slate-700 bg-slate-100 px-2.5 py-1 rounded-md tabular-nums">
-                                        Aug 2021 – Nov 2022
-                                    </span>
-                                </div>
-
-                                <h3 class="font-display font-bold text-lg sm:text-xl text-[#0F172A] leading-snug">
-                                    Head of Digital Performance &amp; Analytics
-                                </h3>
-                                <div class="text-sm font-semibold text-[#047857] mt-1">
-                                    Guaranty Trust Bank Ltd (GTBank) <span class="text-slate-400 font-normal">• Lagos &amp; 4 Markets</span>
-                                </div>
-
-                                <!-- Inline KPI Strip -->
-                                <div class="grid grid-cols-2 divide-x divide-slate-200 my-5 py-3 px-4 rounded-xl bg-slate-50/90 border border-slate-200/70">
-                                    <div class="pr-3">
-                                        <div class="font-mono font-bold text-sm text-[#047857]">5 Analysts • 4 Markets</div>
-                                        <div class="text-[11px] text-slate-500 mt-0.5">Regional Team Governance</div>
-                                    </div>
-                                    <div class="pl-4">
-                                        <div class="font-mono font-bold text-sm text-[#0F172A]">Digital Banking BI</div>
-                                        <div class="text-[11px] text-slate-500 mt-0.5">Retail &amp; Corporate Funnels</div>
-                                    </div>
-                                </div>
-
-                                <ul class="space-y-2.5 text-[13.5px] text-slate-600 leading-relaxed">
-                                    <li class="flex items-start gap-2.5">
-                                        <span class="w-1.5 h-1.5 rounded-full bg-[#047857] mt-2 shrink-0"></span>
-                                        <span>Led a regional analytics team of <strong class="font-semibold text-[#0F172A]">5 specialists across 4 African markets</strong>, governing enterprise digital acquisition, retention telemetry, and executive reporting.</span>
-                                    </li>
-                                    <li class="flex items-start gap-2.5">
-                                        <span class="w-1.5 h-1.5 rounded-full bg-[#047857] mt-2 shrink-0"></span>
-                                        <span>Standardized multi-country KPI architecture across mobile banking platforms and digital onboarding funnels to accelerate customer adoption.</span>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-
-                        <!-- Right Opposite Anchor (Desktop) -->
-                        <div class="hidden lg:flex lg:w-[calc(50%-2.5rem)] flex-col justify-center pl-2">
-                            <span class="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-[#047857]">Multi-Country Governance</span>
-                            <div class="font-display font-bold text-lg text-[#0F172A] mt-1">4 African Banking Markets</div>
-                            <p class="text-sm text-slate-500 mt-1 max-w-xs leading-relaxed">Head of Department overseeing cross-border digital acquisition &amp; customer intelligence</p>
-                        </div>
-                    </div>
-
-                    <!-- MILESTONE 4 (RIGHT ON DESKTOP): Dentsu -->
-                    <div class="relative flex flex-col lg:flex-row lg:justify-between items-start lg:items-center w-full">
-                        <!-- Spine Node -->
-                        <div class="absolute left-4 lg:left-1/2 top-8 lg:top-1/2 -translate-x-1/2 lg:-translate-y-1/2 w-4 h-4 rounded-full bg-[#B45309] ring-4 ring-white shadow-[0_0_0_1px_rgba(180,83,9,0.3)] z-20"></div>
-
-                        <!-- Left Opposite Anchor (Desktop) -->
-                        <div class="hidden lg:flex lg:w-[calc(50%-2.5rem)] flex-col items-end text-right justify-center pr-2">
-                            <span class="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-[#B45309]">Enterprise Media Stewardship</span>
-                            <div class="font-display font-bold text-lg text-[#0F172A] mt-1">$50M+ Portfolio &amp; Pitcher Award</div>
-                            <p class="text-sm text-slate-500 mt-1 max-w-xs leading-relaxed">Standard Chartered • Danone • Arla Foods • Budweiser • MasterCard</p>
-                        </div>
-
-                        <!-- Right Card -->
-                        <div class="w-full pl-11 lg:pl-0 lg:w-[calc(50%-2.5rem)]">
-                            <div class="surface-card rounded-2xl p-6 sm:p-7">
-                                <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
-                                    <span class="inline-flex items-center gap-1.5 font-mono text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md bg-amber-50 text-[#B45309]">
-                                        <span class="w-1.5 h-1.5 rounded-full bg-[#B45309]"></span>
-                                        Global Agency Network
-                                    </span>
-                                    <span class="font-mono text-xs font-semibold text-slate-700 bg-slate-100 px-2.5 py-1 rounded-md tabular-nums">
-                                        Jul 2019 – Aug 2021
-                                    </span>
-                                </div>
-
-                                <h3 class="font-display font-bold text-lg sm:text-xl text-[#0F172A] leading-snug">
-                                    Senior Digital Marketing &amp; Analytics Manager
-                                </h3>
-                                <div class="text-sm font-semibold text-[#B45309] mt-1">
-                                    Dentsu <span class="text-slate-400 font-normal">• Lagos, Nigeria</span>
-                                </div>
-
-                                <!-- Inline KPI Strip -->
-                                <div class="grid grid-cols-2 divide-x divide-slate-200 my-5 py-3 px-4 rounded-xl bg-slate-50/90 border border-slate-200/70">
-                                    <div class="pr-3">
-                                        <div class="font-mono font-bold text-sm text-[#B45309]">$50M+ Media Capital</div>
-                                        <div class="text-[11px] text-slate-500 mt-0.5">4 Direct Analysts</div>
-                                    </div>
-                                    <div class="pl-4">
-                                        <div class="font-mono font-bold text-sm text-[#047857]">2021 Pitcher Award</div>
-                                        <div class="text-[11px] text-slate-500 mt-0.5">Insights &amp; Strategy</div>
-                                    </div>
-                                </div>
-
-                                <ul class="space-y-2.5 text-[13.5px] text-slate-600 leading-relaxed">
-                                    <li class="flex items-start gap-2.5">
-                                        <span class="w-1.5 h-1.5 rounded-full bg-[#B45309] mt-2 shrink-0"></span>
-                                        <span>Stewarded <strong class="font-semibold text-[#0F172A]">$50M+ in enterprise media budgets</strong> and directed <strong class="font-semibold text-[#0F172A]">4 analysts</strong> across blue-chip multinational accounts including <strong class="font-semibold text-[#0F172A]">Standard Chartered, Danone, Arla Foods, Budweiser, and MasterCard</strong>.</span>
-                                    </li>
-                                    <li class="flex items-start gap-2.5">
-                                        <span class="w-1.5 h-1.5 rounded-full bg-[#B45309] mt-2 shrink-0"></span>
-                                        <span>Awarded the <strong class="font-semibold text-[#0F172A]">2021 Pitcher Award</strong> for <em>"Best Use of Insights &amp; Strategy"</em> (Budweiser Smooth Naija King campaign), recognizing commercial ROI driven by audience intelligence.</span>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-
-            <!-- Unified Architectural Credentials Strip (No heavy left borders) -->
-            <div class="mt-20 bg-[#F8FAFC] rounded-2xl border border-slate-200/90 grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-slate-200/90">
-                <div class="p-6 sm:p-7 flex items-start gap-4">
-                    <div class="w-10 h-10 rounded-xl bg-blue-50 text-[#1D4ED8] flex items-center justify-center font-display font-bold text-xs shrink-0">
-                        MBA
-                    </div>
-                    <div>
-                        <div class="font-mono text-[11px] font-semibold uppercase tracking-wider text-slate-500">Academic Credential</div>
-                        <div class="font-display font-bold text-[15px] text-[#0F172A] mt-0.5">Master of Business Administration</div>
-                        <div class="text-xs text-slate-500 mt-1">France • International Strategy &amp; BI</div>
-                    </div>
-                </div>
-
-                <div class="p-6 sm:p-7 flex items-start gap-4">
-                    <div class="w-10 h-10 rounded-xl bg-emerald-50 text-[#047857] flex items-center justify-center font-mono font-bold text-xs shrink-0">
-                        10+Y
-                    </div>
-                    <div>
-                        <div class="font-mono text-[11px] font-semibold uppercase tracking-wider text-slate-500">Leadership Tenure</div>
-                        <div class="font-display font-bold text-[15px] text-[#0F172A] mt-0.5">Data Strategy &amp; BI Governance</div>
-                        <div class="text-xs text-slate-500 mt-1">Enterprise Analytics Across EMEA &amp; Global</div>
-                    </div>
-                </div>
-
-                <div class="p-6 sm:p-7 flex items-start gap-4">
-                    <div class="w-10 h-10 rounded-xl bg-amber-50 text-[#B45309] flex items-center justify-center font-display font-bold text-base shrink-0">
-                        ★
-                    </div>
-                    <div>
-                        <div class="font-mono text-[11px] font-semibold uppercase tracking-wider text-slate-500">Industry Recognition</div>
-                        <div class="font-display font-bold text-[15px] text-[#0F172A] mt-0.5">2021 Pitcher Award Winner</div>
-                        <div class="text-xs text-slate-500 mt-1">Best Use of Insights &amp; Strategy • Dentsu</div>
-                    </div>
-                </div>
-            </div>
-
+            <ol class="foundation-timeline">
+                <li class="foundation-row">
+                    <p class="foundation-date font-mono text-sm text-slate-500">2026 → now</p>
+                    <span class="foundation-node current" aria-hidden="true"></span>
+                    <div class="foundation-copy"><h3 class="font-display font-bold text-xl text-[#0F172A]">Independent <span class="text-base font-medium text-[#1D4ED8]">· AI analytics agents</span></h3><p class="text-base text-slate-600 leading-relaxed mt-2">Designing and shipping Maxim and Flavie: agents that investigate KPI signals and plan marketing budgets.</p></div>
+                </li>
+                <li class="foundation-row">
+                    <p class="foundation-date font-mono text-sm text-slate-500">Feb 2024 – Apr 2026</p>
+                    <span class="foundation-node" aria-hidden="true"></span>
+                    <div class="foundation-copy"><h3 class="font-display font-bold text-xl text-[#0F172A]">On Location (Endeavor) <span class="text-base font-medium text-[#1D4ED8]">· Senior Digital &amp; Analytics Manager</span></h3><p class="text-base text-slate-600 leading-relaxed mt-2">Global Olympic Programmes, Paris 2024 and Milano Cortina 2026. Led digital analytics and performance for marketing and sales.</p></div>
+                </li>
+                <li class="foundation-row">
+                    <p class="foundation-date font-mono text-sm text-slate-500">Earlier</p>
+                    <span class="foundation-node" aria-hidden="true"></span>
+                    <div class="foundation-copy"><h3 class="font-display font-bold text-xl text-[#0F172A]">Europ Assistance</h3><p class="text-base text-slate-600 leading-relaxed mt-2">Digital analytics and measurement.</p></div>
+                </li>
+                <li class="foundation-row">
+                    <p class="foundation-date font-mono text-sm text-slate-500">Earlier</p>
+                    <span class="foundation-node" aria-hidden="true"></span>
+                    <div class="foundation-copy"><h3 class="font-display font-bold text-xl text-[#0F172A]">Dentsu</h3><p class="text-base text-slate-600 leading-relaxed mt-2">Marketing analytics and performance for agency clients.</p></div>
+                </li>
+                <li class="foundation-row">
+                    <p class="foundation-date font-mono text-sm text-slate-500">Earlier</p>
+                    <span class="foundation-node" aria-hidden="true"></span>
+                    <div class="foundation-copy"><h3 class="font-display font-bold text-xl text-[#0F172A]">GTBank</h3><p class="text-base text-slate-600 leading-relaxed mt-2">Led a team of 5 analysts; built attribution models.</p></div>
+                </li>
+                <li class="foundation-row">
+                    <p class="foundation-date font-mono text-sm text-slate-500">Earlier</p>
+                    <span class="foundation-node" aria-hidden="true"></span>
+                    <div class="foundation-copy"><h3 class="font-display font-bold text-xl text-[#0F172A]">Contagious128</h3><p class="text-base text-slate-600 leading-relaxed mt-2">Digital and marketing analytics.</p></div>
+                </li>
+                <li class="foundation-row">
+                    <p class="foundation-date font-mono text-sm text-slate-500">Education</p>
+                    <span class="foundation-node" aria-hidden="true"></span>
+                    <div class="foundation-copy"><h3 class="font-display font-bold text-xl text-[#0F172A]">MBA <span class="text-base font-medium text-[#1D4ED8]">· EMLV Paris</span></h3><p class="text-base text-slate-600 leading-relaxed mt-2">Languages: English · French (A2, improving)</p></div>
+                </li>
+            </ol>
         </div>
     </section>
 
-    <!-- ==================== STRATEGIC VENTURES & ENTERPRISE SYSTEMS ==================== -->
     <section id="case-studies" class="py-24 bg-white border-b border-slate-200/80">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-3xl mb-12">
                 <p class="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#1D4ED8]">Documented Analytics &amp; AI Portfolio</p>
-                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-[#0F172A] tracking-tight mt-3">From business question to working case study</h2>
-                <p class="text-base text-slate-600 mt-4 leading-relaxed">Two public builds that put my approach into practice. Explore the business relevance, why I built each system, and the methodology and limitations in its GitHub README.</p>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-[#0F172A] tracking-tight mt-3">Two AI agents, live today. One in development.</h2>
+                <p class="text-base text-slate-600 mt-4 leading-relaxed">I built the tools I wished we’d had: a way to turn performance signals into structured investigations, and budget questions into evidence-backed scenarios. Maxim and Flavie put that approach into practice through public demos. Executive Co-pilot is the next step.</p>
             </div>
             <div class="space-y-10">
                 <article class="surface-card rounded-2xl overflow-hidden grid grid-cols-1 lg:grid-cols-2">
                     <a href="https://github.com/malahkhai/analytics-ai-portfolio/blob/main/case-studies/01-signal-investigator/README.md" class="case-preview bg-slate-50 p-6 sm:p-8 border-b lg:border-b-0 lg:border-r border-slate-200" aria-label="Read Maxim's complete GitHub README">
-                        <div class="flex justify-between gap-4 mb-6"><span class="font-display font-bold text-lg text-[#0F172A]">Maxim</span><span class="font-mono text-xs text-slate-500 self-center">Working portfolio case study</span></div>
+                        <div class="flex justify-between gap-4 mb-6"><span class="font-display font-bold text-lg text-[#0F172A]">Maxim</span><span class="font-mono text-xs text-slate-500 self-center">Live public demo</span></div>
                         <img src="assets/maxim.jpg" alt="Maxim executive report showing ecommerce investigation findings" width="1280" height="980" loading="lazy" class="w-full rounded-lg border border-slate-200 shadow-sm">
                     </a>
                     <div class="p-6 sm:p-8">
@@ -632,7 +396,7 @@
                 </article>
                 <article class="surface-card rounded-2xl overflow-hidden grid grid-cols-1 lg:grid-cols-2">
                     <a href="https://github.com/malahkhai/analytics-ai-portfolio/blob/main/case-studies/02-marketing-performance-agent/README.md" class="case-preview bg-slate-50 p-6 sm:p-8 border-b lg:border-b-0 lg:border-r border-slate-200" aria-label="Read Flavie's complete GitHub README">
-                        <div class="flex justify-between gap-4 mb-6"><span class="font-display font-bold text-lg text-[#0F172A]">Flavie</span><span class="font-mono text-xs text-slate-500 self-center">Working portfolio case study</span></div>
+                        <div class="flex justify-between gap-4 mb-6"><span class="font-display font-bold text-lg text-[#0F172A]">Flavie</span><span class="font-mono text-xs text-slate-500 self-center">Live public demo</span></div>
                         <img src="assets/flavie.jpg" alt="Flavie marketing performance dashboard with executive findings" width="1280" height="980" loading="lazy" class="w-full rounded-lg border border-slate-200 shadow-sm">
                     </a>
                     <div class="p-6 sm:p-8">
@@ -644,6 +408,14 @@
                         <div class="flex flex-wrap gap-3 mt-6"><a href="https://github.com/malahkhai/analytics-ai-portfolio/blob/main/case-studies/02-marketing-performance-agent/README.md" class="px-5 py-3 rounded-lg bg-[#0F172A] hover:bg-[#1D4ED8] text-white text-sm font-semibold transition-colors">Read GitHub Case Study</a><a href="https://performance-marketing-report-agent.streamlit.app/" class="px-5 py-3 rounded-lg border border-slate-200 text-[#0F172A] hover:bg-slate-50 text-sm font-semibold transition-colors">Explore Live Demo</a></div>
                         <p class="text-sm text-slate-500 leading-relaxed mt-5">Synthetic campaign and CRM data. Budget outcomes are modeled comparisons, rather than realized client uplift or guaranteed returns.</p>
                     </div>
+                </article>
+                <article class="surface-card rounded-2xl p-6 sm:p-8 bg-slate-50" id="executive-copilot">
+                    <div class="flex flex-wrap items-center justify-between gap-4 mb-5"><p class="font-mono text-xs font-semibold uppercase tracking-wider text-[#4338CA]">Next in the portfolio</p><span class="px-3 py-1 rounded-full bg-indigo-50 border border-indigo-200 text-sm font-semibold text-[#4338CA]">In development</span></div>
+                    <h3 class="font-display font-bold text-2xl text-[#0F172A]">Executive Co-pilot</h3>
+                    <p class="font-semibold text-base text-[#1D4ED8] mt-2">A conversation with your data, backed by evidence.</p>
+                    <p class="text-base text-slate-600 leading-relaxed mt-4 max-w-4xl">I’m developing an agent that lets stakeholders ask questions about their business data and explore the evidence behind the answer. The planned experience combines clear explanations with supporting facts, charts and traceable metrics, so a recommendation can be examined rather than simply accepted.</p>
+                    <dl class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6 text-base leading-relaxed"><div><dt class="font-semibold text-[#0F172A]">Business relevance</dt><dd class="text-slate-600 mt-1">Designed to help leaders move from a question to a supported decision, with the analytical context available in the same conversation.</dd></div><div><dt class="font-semibold text-[#0F172A]">Why I’m building it</dt><dd class="text-slate-600 mt-1">To make trusted analytics easier to interrogate: follow up on a finding, inspect the graph behind it, and understand the assumptions informing the agent’s recommendation.</dd></div></dl>
+                    <p class="text-sm text-slate-500 mt-6">Planned capabilities · Not yet available as a public demo.</p>
                 </article>
             </div>
         </div>
@@ -850,85 +622,12 @@
     <!-- ==================== TECHNICAL CAPABILITIES LEDGER ==================== -->
     <section id="capabilities" class="py-24 bg-white border-b border-slate-200/80">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-2xl mb-14">
-                <span class="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-[#4338CA]">Enterprise Architecture &amp; Technical Governance</span>
-                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-[#0F172A] tracking-tight mt-2.5">
-                    Executive Capabilities Matrix
-                </h2>
-                <p class="text-slate-600 mt-3 text-base">
-                    Full-spectrum architectural fluency enabling seamless alignment between cloud data engineering teams, commercial VPs, and product organizations.
-                </p>
-            </div>
-
-            <!-- Unified 3-Column Architectural Capability Ledger -->
-            <div class="rounded-2xl border border-slate-200/90 bg-white shadow-xs grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-slate-200/90">
-
-                <!-- Domain 1 -->
-                <div class="p-7 sm:p-8 flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center gap-2.5 mb-4">
-                            <span class="w-2.5 h-2.5 rounded-full bg-[#1D4ED8]"></span>
-                            <span class="font-mono text-xs font-semibold uppercase tracking-wider text-slate-500">Domain I</span>
-                        </div>
-                        <h3 class="font-display font-bold text-lg text-[#0F172A]">Enterprise BI &amp; Data Warehousing</h3>
-                        <p class="text-sm text-slate-600 mt-2 mb-6 leading-relaxed">
-                            Single-source-of-truth attribution connecting digital touchpoints with enterprise CRM &amp; financial ledgers.
-                        </p>
-                    </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200/90 text-xs font-medium text-[#0F172A]">Snowflake</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200/90 text-xs font-medium text-[#0F172A]">Google Analytics 4</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200/90 text-xs font-medium text-[#0F172A]">Salesforce CRM</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200/90 text-xs font-medium text-[#0F172A]">Looker Studio</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200/90 text-xs font-medium text-[#0F172A]">SQL &amp; Data Modeling</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200/90 text-xs font-medium text-[#0F172A]">BigQuery</span>
-                    </div>
-                </div>
-
-                <!-- Domain 2 -->
-                <div class="p-7 sm:p-8 flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center gap-2.5 mb-4">
-                            <span class="w-2.5 h-2.5 rounded-full bg-[#047857]"></span>
-                            <span class="font-mono text-xs font-semibold uppercase tracking-wider text-slate-500">Domain II</span>
-                        </div>
-                        <h3 class="font-display font-bold text-lg text-[#0F172A]">Predictive AI &amp; Revenue Science</h3>
-                        <p class="text-sm text-slate-600 mt-2 mb-6 leading-relaxed">
-                            Forward-looking commercial forecasting, media mix evaluation, and conversion experimentation.
-                        </p>
-                    </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200/90 text-xs font-medium text-[#0F172A]">Google Vertex AI</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200/90 text-xs font-medium text-[#0F172A]">Snowflake Cortex AI</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200/90 text-xs font-medium text-[#0F172A]">Arima Plus</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200/90 text-xs font-medium text-[#0F172A]">Multi-Touch Attribution</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200/90 text-xs font-medium text-[#0F172A]">CRO &amp; Experimentation</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200/90 text-xs font-medium text-[#0F172A]">Python Analytics</span>
-                    </div>
-                </div>
-
-                <!-- Domain 3 -->
-                <div class="p-7 sm:p-8 flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center gap-2.5 mb-4">
-                            <span class="w-2.5 h-2.5 rounded-full bg-[#B45309]"></span>
-                            <span class="font-mono text-xs font-semibold uppercase tracking-wider text-slate-500">Domain III</span>
-                        </div>
-                        <h3 class="font-display font-bold text-lg text-[#0F172A]">Executive Governance &amp; Product</h3>
-                        <p class="text-sm text-slate-600 mt-2 mb-6 leading-relaxed">
-                            Cross-border stakeholder alignment, P&amp;L media stewardship, and full-stack AI product execution.
-                        </p>
-                    </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200/90 text-xs font-medium text-[#0F172A]">P&amp;L Stewardship</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200/90 text-xs font-medium text-[#0F172A]">Cross-Market Leadership</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200/90 text-xs font-medium text-[#0F172A]">Boardroom Reporting</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200/90 text-xs font-medium text-[#0F172A]">MarTech Governance</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200/90 text-xs font-medium text-[#0F172A]">0-to-1 SaaS &amp; iOS</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200/90 text-xs font-medium text-[#0F172A]">MBA Strategic Planning</span>
-                    </div>
-                </div>
-
+            <div class="max-w-3xl mb-12"><p class="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#4338CA]">Skills &amp; Stack</p><h2 class="font-display font-extrabold text-3xl sm:text-4xl text-[#0F172A] tracking-tight mt-3">Measurement first. AI on top.</h2><p class="text-base text-slate-600 leading-relaxed mt-4">Reliable measurement is the foundation of my work. I build the data and reporting layer first, then apply AI to investigate, explain and support decisions.</p></div>
+            <div class="rounded-2xl border border-slate-200/90 bg-white shadow-xs grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
+                <article class="p-6 sm:p-7"><h3 class="font-mono text-sm font-semibold uppercase tracking-wider text-[#1D4ED8] border-b border-slate-200 pb-4 mb-5">Measurement</h3><div class="flex flex-wrap gap-2"><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">GA4</span><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">GTM</span><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">Attribution</span><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">Measurement frameworks</span><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">Consent</span></div></article>
+                <article class="p-6 sm:p-7"><h3 class="font-mono text-sm font-semibold uppercase tracking-wider text-[#1D4ED8] border-b border-slate-200 pb-4 mb-5">Data &amp; BI</h3><div class="flex flex-wrap gap-2"><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">SQL</span><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">BigQuery</span><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">Snowflake</span><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">Tableau</span><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">Power BI</span><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">Looker Studio</span></div></article>
+                <article class="p-6 sm:p-7"><h3 class="font-mono text-sm font-semibold uppercase tracking-wider text-[#1D4ED8] border-b border-slate-200 pb-4 mb-5">AI Agents</h3><div class="flex flex-wrap gap-2"><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">Python</span><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">LLM APIs</span><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">Vertex AI</span><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">Forecasting (ARIMA)</span></div></article>
+                <article class="p-6 sm:p-7"><h3 class="font-mono text-sm font-semibold uppercase tracking-wider text-[#1D4ED8] border-b border-slate-200 pb-4 mb-5">Leadership &amp; Craft</h3><div class="flex flex-wrap gap-2"><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">Executive reporting</span><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">KPI definitions</span><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">Tracking &amp; tagging plans</span><span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-sm text-[#0F172A]">Team leadership</span></div></article>
             </div>
         </div>
     </section>
