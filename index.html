@@ -45,7 +45,6 @@
                 <a href="#mandate" class="hover:text-[#0F172A] transition-colors py-2">Four Pillars</a>
                 <a href="#experience" class="hover:text-[#0F172A] transition-colors py-2">Experience</a>
                 <a href="#case-studies" data-case-studies-placement="desktop_nav" class="hover:text-[#0F172A] transition-colors py-2">Case Studies</a>
-                <a href="#initiatives" class="hover:text-[#0F172A] transition-colors py-2">Ventures</a>
                 <a href="#capabilities" class="hover:text-[#0F172A] transition-colors py-2">Capabilities</a>
             </nav>
 
@@ -68,7 +67,6 @@
             <a href="#mandate" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Four Pillars</a>
             <a href="#experience" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Experience</a>
             <a href="#case-studies" data-case-studies-placement="mobile_nav" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Case Studies</a>
-                <a href="#initiatives" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Ventures</a>
             <a href="#capabilities" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Capabilities</a>
             <div class="pt-3 mt-2 border-t border-slate-100 flex gap-2">
                 <a href="https://www.linkedin.com/in/akinolaakintunde" target="_blank" rel="noopener noreferrer" class="linkedin-button text-center px-4 py-2.5 rounded-lg text-sm font-semibold transition-colors">LinkedIn</a>
@@ -176,13 +174,13 @@
 
                     </div>
                     <section class="mba-card" aria-labelledby="mba-title">
-                        <div>
+                        <div class="mba-card-top">
                             <p class="mba-label">MBA · 2022–2023</p>
-                            <h2 id="mba-title" class="font-display font-bold text-lg text-[#0F172A]">Master of Business Administration</h2>
-                            <p class="text-sm font-semibold text-[#1D4ED8] mt-1">Digital Strategy &amp; Transformation</p>
-                            <a class="school-link text-sm text-slate-600 mt-2 inline-flex" href="https://www.emlv.fr/">École de Management Léonard de Vinci (EMLV)</a>
+                            <img src="assets/emlv.png" alt="" width="599" height="156" class="mba-logo">
                         </div>
-                        <img src="assets/emlv.png" alt="" width="599" height="156" class="mba-logo">
+                        <h2 id="mba-title" class="font-display font-bold text-[#0F172A]">Master of Business Administration</h2>
+                        <p class="mba-specialization font-semibold text-[#1D4ED8] mt-1">Digital Strategy &amp; Transformation</p>
+                        <a class="mba-school school-link text-slate-600 mt-2 inline-flex" href="https://www.emlv.fr/">École de Management Léonard de Vinci</a>
                     </section>
                 </div>
 
@@ -266,6 +264,7 @@
                     <div class="foundation-copy">
                         <h3 class="font-display font-bold text-xl text-[#0F172A]">On Location (Endeavor)</h3>
                         <p class="text-base font-medium text-[#1D4ED8] mt-1">Senior Digital &amp; Analytics Manager, Global Olympic Programmes</p>
+                        <p class="text-sm text-slate-600 mt-2">(Paris24, Milan26 and LA28) + FIFA World Cup 26</p>
                     </div>
                 </li>
                 <li class="foundation-row">
@@ -404,204 +403,6 @@
         </div>
     </section>
 
-    <section id="initiatives" class="py-24 ventures-section border-b border-slate-200/80">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-            <!-- Header & Segmented Filter Control -->
-            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14">
-                <div class="max-w-2xl">
-                    <span class="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-[#047857]">0-to-1 Strategic Ventures &amp; Enterprise Architecture</span>
-                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-[#0F172A] tracking-tight mt-2.5">
-                        Enterprise Systems &amp; Applied AI Products
-                    </h2>
-                    <p class="text-slate-600 mt-3 text-base">
-                        Production ML forecasting pipelines, MarTech taxonomy governance systems, and commercial AI applications architected and delivered end-to-end.
-                    </p>
-                </div>
-
-                <!-- Clean Segmented Control -->
-                <div class="inline-flex p-1 rounded-xl bg-slate-200/70 border border-slate-200 self-start lg:self-auto" id="filter-container">
-                    <button data-filter="all" class="filter-btn px-4 py-2 rounded-lg text-xs font-semibold bg-white text-[#0F172A] shadow-xs transition-all">
-                        All (6)
-                    </button>
-                    <button data-filter="enterprise" class="filter-btn px-4 py-2 rounded-lg text-xs font-semibold text-slate-600 hover:text-[#0F172A] transition-all">
-                        Enterprise BI &amp; ML
-                    </button>
-                    <button data-filter="ventures" class="filter-btn px-4 py-2 rounded-lg text-xs font-semibold text-slate-600 hover:text-[#0F172A] transition-all">
-                        Applied AI Products
-                    </button>
-                </div>
-            </div>
-
-            <!-- Initiatives Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="initiatives-grid">
-
-                <!-- 1. LA28 Predictive Revenue Engine -->
-                <article class="initiative-card venture-blue surface-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between" data-category="enterprise">
-                    <div>
-                        <div class="flex items-center justify-between gap-2 mb-4">
-                            <span class="font-mono text-[11px] font-semibold px-2.5 py-1 rounded-md bg-blue-50 text-[#1D4ED8]">
-                                Enterprise ML Forecasting
-                            </span>
-                            <span class="font-mono text-[11px] text-slate-400">LA28 Program</span>
-                        </div>
-                        <h3 class="font-display font-bold text-lg text-[#0F172A]">LA28 Predictive Revenue Engine</h3>
-                        <p class="text-sm text-slate-600 mt-2.5 leading-relaxed">
-                            Time-series machine learning pipeline engineered on <strong class="font-semibold text-[#0F172A]">Google Vertex AI, Snowflake Cortex AI, and Arima Plus</strong> to forecast multi-year hospitality demand curves and pricing tiers.
-                        </p>
-                    </div>
-                    <div class="mt-6 pt-5 border-t border-slate-100">
-                        <div class="flex flex-wrap gap-1.5 mb-5">
-                            <span class="px-2.5 py-1 rounded-md bg-slate-100/90 text-slate-600 font-mono text-[11px]">Vertex AI</span>
-                            <span class="px-2.5 py-1 rounded-md bg-slate-100/90 text-slate-600 font-mono text-[11px]">Snowflake Cortex</span>
-                            <span class="px-2.5 py-1 rounded-md bg-slate-100/90 text-slate-600 font-mono text-[11px]">Arima Plus</span>
-                        </div>
-                        <button onclick="openBrief('la28')" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0F172A] hover:text-[#1D4ED8] transition-colors group">
-                            <span>Inspect Executive Brief</span>
-
-                        </button>
-                    </div>
-                </article>
-
-                <!-- 2. UTM Govern -->
-                <article class="initiative-card venture-green surface-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between" data-category="enterprise">
-                    <div>
-                        <div class="flex items-center justify-between gap-2 mb-4">
-                            <span class="font-mono text-[11px] font-semibold px-2.5 py-1 rounded-md bg-emerald-50 text-[#047857]">
-                                MarTech Governance SaaS
-                            </span>
-                            <span class="font-mono text-[11px] text-slate-400">Data Integrity</span>
-                        </div>
-                        <h3 class="font-display font-bold text-lg text-[#0F172A]">UTM Govern</h3>
-                        <p class="text-sm text-slate-600 mt-2.5 leading-relaxed">
-                            Enterprise campaign taxonomy and attribution governance platform eliminating broken tracking schemas across multi-agency media deployments to protect executive BI integrity.
-                        </p>
-                    </div>
-                    <div class="mt-6 pt-5 border-t border-slate-100">
-                        <div class="flex flex-wrap gap-1.5 mb-5">
-                            <span class="px-2.5 py-1 rounded-md bg-slate-100/90 text-slate-600 font-mono text-[11px]">GA4 Governance</span>
-                            <span class="px-2.5 py-1 rounded-md bg-slate-100/90 text-slate-600 font-mono text-[11px]">Taxonomy Rules</span>
-                            <span class="px-2.5 py-1 rounded-md bg-slate-100/90 text-slate-600 font-mono text-[11px]">BI Hygiene</span>
-                        </div>
-                        <button onclick="openBrief('utmgovern')" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0F172A] hover:text-[#047857] transition-colors group">
-                            <span>Inspect Executive Brief</span>
-
-                        </button>
-                    </div>
-                </article>
-
-                <!-- 3. ReplyPass -->
-                <article class="initiative-card venture-indigo surface-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between" data-category="ventures">
-                    <div>
-                        <div class="flex items-center justify-between gap-2 mb-4">
-                            <span class="font-mono text-[11px] font-semibold px-2.5 py-1 rounded-md bg-indigo-50 text-[#4338CA]">
-                                AI Workflow Automation
-                            </span>
-                            <span class="font-mono text-[11px] text-slate-400">B2B SaaS</span>
-                        </div>
-                        <h3 class="font-display font-bold text-lg text-[#0F172A]">ReplyPass</h3>
-                        <p class="text-sm text-slate-600 mt-2.5 leading-relaxed">
-                            AI-powered executive communications and customer response automation system designed to compress response latency while enforcing brand governance and tone compliance.
-                        </p>
-                    </div>
-                    <div class="mt-6 pt-5 border-t border-slate-100">
-                        <div class="flex flex-wrap gap-1.5 mb-5">
-                            <span class="px-2.5 py-1 rounded-md bg-slate-100/90 text-slate-600 font-mono text-[11px]">LLM Orchestration</span>
-                            <span class="px-2.5 py-1 rounded-md bg-slate-100/90 text-slate-600 font-mono text-[11px]">TypeScript</span>
-                            <span class="px-2.5 py-1 rounded-md bg-slate-100/90 text-slate-600 font-mono text-[11px]">API Architecture</span>
-                        </div>
-                        <button onclick="openBrief('replypass')" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0F172A] hover:text-[#4338CA] transition-colors group">
-                            <span>Inspect Executive Brief</span>
-
-                        </button>
-                    </div>
-                </article>
-
-                <!-- 4. MoveAtlas -->
-                <article class="initiative-card venture-blue surface-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between" data-category="ventures">
-                    <div>
-                        <div class="flex items-center justify-between gap-2 mb-4">
-                            <span class="font-mono text-[11px] font-semibold px-2.5 py-1 rounded-md bg-blue-50 text-[#1D4ED8]">
-                                Global Mobility Intelligence
-                            </span>
-                            <span class="font-mono text-[11px] text-slate-400">Decision Engine</span>
-                        </div>
-                        <h3 class="font-display font-bold text-lg text-[#0F172A]">MoveAtlas</h3>
-                        <p class="text-sm text-slate-600 mt-2.5 leading-relaxed">
-                            Data-driven international relocation and talent mobility decision platform synthesizing visa pathways, cost-of-living benchmarks, and tax parameters into structured roadmaps.
-                        </p>
-                    </div>
-                    <div class="mt-6 pt-5 border-t border-slate-100">
-                        <div class="flex flex-wrap gap-1.5 mb-5">
-                            <span class="px-2.5 py-1 rounded-md bg-slate-100/90 text-slate-600 font-mono text-[11px]">Decision Modeling</span>
-                            <span class="px-2.5 py-1 rounded-md bg-slate-100/90 text-slate-600 font-mono text-[11px]">Full-Stack Web</span>
-                            <span class="px-2.5 py-1 rounded-md bg-slate-100/90 text-slate-600 font-mono text-[11px]">Data Synthesis</span>
-                        </div>
-                        <button onclick="openBrief('moveatlas')" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0F172A] hover:text-[#1D4ED8] transition-colors group">
-                            <span>Inspect Executive Brief</span>
-
-                        </button>
-                    </div>
-                </article>
-
-                <!-- 5. Sayylo -->
-                <article class="initiative-card venture-amber surface-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between" data-category="ventures">
-                    <div>
-                        <div class="flex items-center justify-between gap-2 mb-4">
-                            <span class="font-mono text-[11px] font-semibold px-2.5 py-1 rounded-md bg-amber-50 text-[#B45309]">
-                                Consumer Mobile • iOS
-                            </span>
-                            <span class="font-mono text-[11px] text-slate-400">App Store</span>
-                        </div>
-                        <h3 class="font-display font-bold text-lg text-[#0F172A]">Sayylo</h3>
-                        <p class="text-sm text-slate-600 mt-2.5 leading-relaxed">
-                            Production iOS mobile application launched on the Apple App Store, demonstrating end-to-end commercial product ownership from UX specification and telemetry to release.
-                        </p>
-                    </div>
-                    <div class="mt-6 pt-5 border-t border-slate-100">
-                        <div class="flex flex-wrap gap-1.5 mb-5">
-                            <span class="px-2.5 py-1 rounded-md bg-slate-100/90 text-slate-600 font-mono text-[11px]">iOS Ecosystem</span>
-                            <span class="px-2.5 py-1 rounded-md bg-slate-100/90 text-slate-600 font-mono text-[11px]">Product Telemetry</span>
-                            <span class="px-2.5 py-1 rounded-md bg-slate-100/90 text-slate-600 font-mono text-[11px]">0-to-1 Launch</span>
-                        </div>
-                        <button onclick="openBrief('sayylo')" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0F172A] hover:text-[#B45309] transition-colors group">
-                            <span>Inspect Executive Brief</span>
-
-                        </button>
-                    </div>
-                </article>
-
-                <!-- 6. Renewed Faith -->
-                <article class="initiative-card venture-green surface-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between" data-category="ventures">
-                    <div>
-                        <div class="flex items-center justify-between gap-2 mb-4">
-                            <span class="font-mono text-[11px] font-semibold px-2.5 py-1 rounded-md bg-emerald-50 text-[#047857]">
-                                Digital Content Platform
-                            </span>
-                            <span class="font-mono text-[11px] text-slate-400">Retention Product</span>
-                        </div>
-                        <h3 class="font-display font-bold text-lg text-[#0F172A]">Renewed Faith</h3>
-                        <p class="text-sm text-slate-600 mt-2.5 leading-relaxed">
-                            AI-assisted daily reflection and personalized content platform built around cohort retention analytics, structured content delivery, and low-friction mobile engagement.
-                        </p>
-                    </div>
-                    <div class="mt-6 pt-5 border-t border-slate-100">
-                        <div class="flex flex-wrap gap-1.5 mb-5">
-                            <span class="px-2.5 py-1 rounded-md bg-slate-100/90 text-slate-600 font-mono text-[11px]">Retention Design</span>
-                            <span class="px-2.5 py-1 rounded-md bg-slate-100/90 text-slate-600 font-mono text-[11px]">AI Personalization</span>
-                            <span class="px-2.5 py-1 rounded-md bg-slate-100/90 text-slate-600 font-mono text-[11px]">Cloud Hosting</span>
-                        </div>
-                        <button onclick="openBrief('renewedfaith')" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0F172A] hover:text-[#047857] transition-colors group">
-                            <span>Inspect Executive Brief</span>
-
-                        </button>
-                    </div>
-                </article>
-
-            </div>
-        </div>
-    </section>
-
     <!-- ==================== TECHNICAL CAPABILITIES LEDGER ==================== -->
     <section id="capabilities" class="py-24 bg-white border-b border-slate-200/80">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -696,42 +497,6 @@
         </div>
     </footer>
 
-    <!-- ==================== EXECUTIVE BRIEF MODAL ==================== -->
-    <div id="brief-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/45 backdrop-blur-xs">
-        <div class="bg-white border border-slate-200 rounded-2xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl relative">
-            <button id="close-modal-btn" aria-label="Close Executive Brief" class="absolute top-5 right-5 p-2 rounded-lg text-slate-400 hover:text-slate-900 hover:bg-slate-100 transition-colors">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
-                </svg>
-            </button>
-
-            <span id="modal-category" class="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#1D4ED8]"></span>
-            <h3 id="modal-title" class="font-display font-extrabold text-2xl text-[#0F172A] mt-1 tracking-tight"></h3>
-
-            <div class="mt-6 rounded-xl border border-slate-200/90 divide-y divide-slate-200/80 text-sm text-slate-600 leading-relaxed overflow-hidden">
-                <div class="p-4 sm:p-5 bg-white">
-                    <div class="font-mono text-[11px] font-semibold uppercase tracking-wider text-slate-500">Business Mandate &amp; Challenge</div>
-                    <p id="modal-mandate" class="mt-1.5"></p>
-                </div>
-                <div class="p-4 sm:p-5 bg-slate-50/60">
-                    <div class="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#1D4ED8]">Architectural &amp; Leadership Execution</div>
-                    <p id="modal-architecture" class="mt-1.5"></p>
-                </div>
-                <div class="p-4 sm:p-5 bg-emerald-50/35">
-                    <div class="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#047857]">Commercial &amp; Strategic Impact</div>
-                    <p id="modal-impact" class="mt-1.5 font-medium text-[#0F172A]"></p>
-                </div>
-            </div>
-
-            <div class="mt-6 flex justify-end">
-                <button id="close-modal-footer-btn" class="px-5 py-2.5 rounded-lg bg-[#0F172A] hover:bg-[#1D4ED8] text-white text-xs font-semibold uppercase tracking-wider transition-colors">
-                    Close Dossier Brief
-                </button>
-            </div>
-        </div>
-    </div>
-
-    <!-- ==================== INTERACTIVE & PARALLAX ENGINE ==================== -->
     <section id="analytics-panel" class="analytics-panel" aria-labelledby="analytics-heading" hidden>
         <h2 id="analytics-heading" class="font-display font-bold text-lg">Analytics preferences</h2>
         <p class="text-sm text-slate-600 mt-2">With your permission, Google Analytics measures visits and link clicks. You can change your choice in the footer.</p>

@@ -4,8 +4,8 @@ Static GitHub Pages website based on the supplied executive portfolio design, wi
 
 ## Edit and preview
 
-- `index.html`: profile, career history, four pillars, brands, case studies and ventures.
-- `script.js`: parallax, mobile navigation, venture filtering and executive briefs.
+- `index.html`: profile, career history, four pillars, brands, and case studies.
+- `script.js`: parallax, and mobile navigation.
 - `theme.css` and `tailwind.config.cjs`: inputs for the compiled `styles.css`.
 - `assets/`: project previews and favicon.
 - `portfolio.css`: shared site styles.

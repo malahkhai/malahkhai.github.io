@@ -98,13 +98,6 @@ a:focus-visible, button:focus-visible { outline: 3px solid #1D4ED8; outline-offs
 .agent-roadmap { grid-column: 1 / -1; background: #f5f3ff; border-color: #ddd6fe; }
 @media (min-width: 768px) { .agent-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
-.ventures-section { background: linear-gradient(155deg, #eef2ff, #f8fafc 55%, #f0fdfa); }
-.initiative-card { background: linear-gradient(160deg, var(--venture-wash), #fff 60%); }
-.venture-blue { --venture-wash: #eff6ff; }
-.venture-green { --venture-wash: #ecfdf5; }
-.venture-indigo { --venture-wash: #eef2ff; }
-.venture-amber { --venture-wash: #fffbeb; }
-
 .skills-layout { display: grid; gap: 1.25rem; }
 .skills-workflow { display: grid; gap: .75rem; list-style: none; }
 .skills-card { display: grid; align-content: start; gap: .65rem; padding: 1.5rem; border: 1px solid #dbe5f1; border-radius: 1rem; background: var(--skills-wash); }
@@ -162,11 +155,14 @@ a:focus-visible, button:focus-visible { outline: 3px solid #1D4ED8; outline-offs
 .language-switch button:hover { color: #1d4ed8; }
 .ledger-money { display: flex; flex-wrap: wrap; align-items: baseline; gap: .125rem .4rem; }
 .ledger-original { color: #475569; font-size: .675rem; font-weight: 600; letter-spacing: 0; white-space: nowrap; }
-.mba-card { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) clamp(6.5rem, 11vw, 9.5rem); gap: 1rem; align-items: center; margin-top: 1rem; padding: 1.15rem 1.25rem; border: 1px solid #e2e8f0; border-radius: 1rem; background: #fff; }
-.mba-label { margin-bottom: .35rem; font-family: "JetBrains Mono", monospace; font-size: .8rem; font-weight: 700; color: #1d4ed8; }
-.mba-logo { width: 100%; height: auto; }
+.mba-card { position: relative; margin-top: 1rem; padding: 1.15rem 1.25rem; border: 1px solid #e2e8f0; border-radius: 1rem; background: #fff; }
+.mba-card-top { display: flex; align-items: center; justify-content: space-between; gap: .75rem; margin-bottom: .55rem; }
+.mba-label { font-family: "JetBrains Mono", monospace; font-size: .8rem; font-weight: 700; color: #1d4ed8; }
+.mba-logo { width: clamp(5rem, 8vw, 7.25rem); height: auto; }
+#mba-title { font-size: clamp(.875rem, 3.9vw, 1.125rem); }
+.mba-specialization, .mba-school { font-size: clamp(.75rem, 3.25vw, .875rem); }
 @media (max-width: 400px) {
     .header-actions { gap: .35rem; }
-    .mba-card { grid-template-columns: minmax(0, 1fr); }
-    .mba-logo { max-width: 9.5rem; }
+    .mba-card { padding-inline: .75rem; }
+    .mba-school { letter-spacing: -.025em; }
 }

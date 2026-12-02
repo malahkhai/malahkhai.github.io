@@ -41,7 +41,6 @@
         }
     }
 
-    window.portfolioTranslate = translate;
     const buttons = [...switcher.querySelectorAll('button[data-language]')];
 
     function setLanguage(next) {
