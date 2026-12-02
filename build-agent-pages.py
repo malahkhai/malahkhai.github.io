@@ -19,7 +19,7 @@ PROJECTS = {
     ),
     "copilot": (
         "Enterprise Analytics Copilot | Conversational Business Intelligence",
-        "Ask a business question in plain language and explore the answer through SQL-backed charts and source citations.",
+        "Try a guided business question and explore a saved answer with SQL-backed charts and source citations.",
         "Enterprise Analytics Copilot comparing acquisition results",
     ),
 }
