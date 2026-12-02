@@ -1,6 +1,6 @@
 # Akinola Akintunde — Executive Portfolio
 
-Static GitHub Pages website based on the supplied executive portfolio design, with four leadership pillars and documented Maxim and Flavie case studies.
+Static GitHub Pages website based on the supplied executive portfolio design, with four leadership pillars and documented Maxim, Flavie, and Enterprise Analytics Copilot case studies.
 
 ## Edit and preview
 
@@ -10,7 +10,7 @@ Static GitHub Pages website based on the supplied executive portfolio design, wi
 - `assets/`: project previews and favicon.
 - `portfolio.css`: shared site styles.
 
-After changing either agent card in `index.html`, run `python3 build-agent-pages.py` to update the standalone `/maxim/` and `/flavie/` pages.
+After changing an agent card in `index.html`, run `python3 build-agent-pages.py` to update the standalone `/maxim/`, `/flavie/`, and `/copilot/` pages.
 
 After changing utility classes in the HTML or JavaScript, rebuild the stylesheet:
 

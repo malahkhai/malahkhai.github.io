@@ -7,7 +7,8 @@
                 const project = params.get("project") || params.get("utm_content");
                 const campaign = params.get("utm_campaign");
                 const agentCampaign = campaign === "ai_agents_portfolio" || campaign === "featured_projects";
-                const targetId = project === "maxim" || project === "flavie" ? project
+                const knownProjects = ["maxim", "flavie", "copilot", "executive-copilot"];
+                const targetId = knownProjects.includes(project) ? project
                     : agentCampaign ? "case-studies" : null;
                 if (targetId) {
                     document.getElementById(targetId)?.scrollIntoView({

@@ -95,7 +95,13 @@ a:focus-visible, button:focus-visible { outline: 3px solid #1D4ED8; outline-offs
 .agent-card-body { display: flex; flex-direction: column; flex: 1; }
 .agent-card-body > :first-child { margin-top: 0; }
 .agent-card-body > div { margin-top: auto; padding-top: 1.5rem; }
-.agent-roadmap { grid-column: 1 / -1; background: #f5f3ff; border-color: #ddd6fe; }
+.agent-card--copilot { --agent-accent: #5b21b6; --agent-wash: #f5f3ff; grid-column: 1 / -1; position: relative; }
+.agent-anchor { position: absolute; top: 0; }
+@media (min-width: 900px) {
+    .agent-grid .agent-card--copilot .agent-card-heading { grid-template-columns: minmax(0, 1fr) 250px; }
+    .agent-grid .agent-card--copilot dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+    .agent-grid .agent-card--copilot dl > div { margin: 0; }
+}
 @media (min-width: 768px) { .agent-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 .skills-layout { display: grid; gap: 1.25rem; }

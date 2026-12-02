@@ -17,6 +17,11 @@ PROJECTS = {
         "If we had another €50,000 to invest, where should it go? Compare three budget plans and explore the evidence behind them.",
         "Flavie’s marketing performance dashboard",
     ),
+    "copilot": (
+        "Enterprise Analytics Copilot | Conversational Business Intelligence",
+        "Ask a business question in plain language and explore the answer through SQL-backed charts and source citations.",
+        "Enterprise Analytics Copilot comparing acquisition results",
+    ),
 }
 
 homepage = (ROOT / "index.html").read_text()
@@ -76,4 +81,5 @@ for slug, (title, description, image_alt) in PROJECTS.items():
 </html>
 '''
     output = ROOT / slug / "index.html"
+    output.parent.mkdir(exist_ok=True)
     output.write_text(page)
