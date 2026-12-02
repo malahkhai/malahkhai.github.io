@@ -154,11 +154,12 @@
                 var item = briefsData[key];
                 if (!item || !briefModal) return;
 
-                document.getElementById("modal-category").textContent = item.category;
-                document.getElementById("modal-title").textContent = item.title;
-                document.getElementById("modal-mandate").textContent = item.mandate;
-                document.getElementById("modal-architecture").textContent = item.architecture;
-                document.getElementById("modal-impact").textContent = item.impact;
+                const translate = window.portfolioTranslate || (text => text);
+                document.getElementById("modal-category").textContent = translate(item.category);
+                document.getElementById("modal-title").textContent = translate(item.title);
+                document.getElementById("modal-mandate").textContent = translate(item.mandate);
+                document.getElementById("modal-architecture").textContent = translate(item.architecture);
+                document.getElementById("modal-impact").textContent = translate(item.impact);
 
                 previousFocus = document.activeElement;
                 briefModal.classList.remove("hidden");

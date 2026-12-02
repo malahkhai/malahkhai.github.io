@@ -149,3 +149,24 @@ a:focus-visible, button:focus-visible { outline: 3px solid #1D4ED8; outline-offs
 }
 .analytics-actions button:hover { background: #f1f5f9; }
 #analytics-settings { text-decoration: underline; text-underline-offset: .2em; }
+
+.header-identity { min-width: 0; }
+.header-identity > :first-child { flex-shrink: 0; }
+.header-actions { display: flex; align-items: center; gap: .65rem; flex-shrink: 0; }
+.header-linkedin { display: none; }
+@media (min-width: 640px) { .header-linkedin { display: inline-flex; } }
+.language-switch { display: inline-flex; gap: .125rem; padding: .2rem; border: 1px solid #cbd5e1; border-radius: .6rem; }
+.language-switch[hidden] { display: none; }
+.language-switch button { padding: .35rem .45rem; border-radius: .35rem; font-size: .75rem; font-weight: 700; color: #475569; }
+.language-switch button[aria-pressed="true"] { background: #e8efff; color: #1d4ed8; }
+.language-switch button:hover { color: #1d4ed8; }
+.ledger-money { display: flex; flex-wrap: wrap; align-items: baseline; gap: .125rem .4rem; }
+.ledger-original { color: #475569; font-size: .675rem; font-weight: 600; letter-spacing: 0; white-space: nowrap; }
+.mba-card { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) clamp(6.5rem, 11vw, 9.5rem); gap: 1rem; align-items: center; margin-top: 1rem; padding: 1.15rem 1.25rem; border: 1px solid #e2e8f0; border-radius: 1rem; background: #fff; }
+.mba-label { margin-bottom: .35rem; font-family: "JetBrains Mono", monospace; font-size: .8rem; font-weight: 700; color: #1d4ed8; }
+.mba-logo { width: 100%; height: auto; }
+@media (max-width: 400px) {
+    .header-actions { gap: .35rem; }
+    .mba-card { grid-template-columns: minmax(0, 1fr); }
+    .mba-logo { max-width: 9.5rem; }
+}

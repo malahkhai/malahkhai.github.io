@@ -22,6 +22,7 @@ PROJECTS = {
 homepage = (ROOT / "index.html").read_text()
 fonts = re.search(r'<link href="https://fonts\.googleapis\.com/[^"\n]+"[^>]+>', homepage)[0]
 panel = re.search(r'^    <section id="analytics-panel"[^>]*>\n.*?^    </section>', homepage, re.M | re.S)[0]
+switch = dedent(re.search(r'^ +<div class="language-switch"[^>]*>\n.*?^ +</div>', homepage, re.M | re.S)[0])
 preferences = re.search(r'<button id="analytics-settings"[^\n]+</button>', homepage)[0]
 
 for slug, (title, description, image_alt) in PROJECTS.items():
@@ -48,13 +49,18 @@ for slug, (title, description, image_alt) in PROJECTS.items():
     <link rel="stylesheet" href="/styles.css">
     <link rel="stylesheet" href="/portfolio.css">
     <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+    <script src="/translations-fr.js" defer></script>
+    <script src="/language.js" defer></script>
     <script src="/analytics.js" defer></script>
 </head>
 <body class="antialiased">
     <header class="bg-white border-b border-slate-200">
         <nav class="max-w-3xl mx-auto px-6 py-5 flex flex-wrap items-center justify-between gap-4" aria-label="Portfolio">
             <a href="/" class="font-display font-bold text-[#0F172A]">Akinola Akintunde</a>
-            <a href="/#case-studies" class="text-sm font-semibold text-[#1D4ED8]">All case studies</a>
+            <div class="header-actions">
+                <a href="/#case-studies" class="text-sm font-semibold text-[#1D4ED8]">All case studies</a>
+{indent(switch, '                ')}
+            </div>
         </nav>
     </header>
     <main class="agent-section py-20">
